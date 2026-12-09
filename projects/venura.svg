@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 214" width="100%" role="img" aria-labelledby="pvn-title pvn-desc">
+  <title id="pvn-title">Venura — Realtime Sports Venue Booking Platform</title>
+  <desc id="pvn-desc">Pixel project card for Venura, a multi-court sports booking web application built with React, Vite, Supabase Realtime, and Midtrans Snap.</desc>
+
+  <defs>
+    <pattern id="pvn-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#252A40" />
+    </pattern>
+    <clipPath id="pvn-frame">
+      <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" />
+    </clipPath>
+    <clipPath id="pvn-scene">
+      <rect x="26" y="56" width="100" height="100" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .pvn-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .pvn-live { animation: pvnLive 2.6s steps(2, end) infinite; }
+    @keyframes pvnLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .pvn-ball { animation: pvnRally 4.2s ease-in-out infinite; }
+    @keyframes pvnRally {
+      0%, 100% { transform: translate(0px, 0px); }
+      25%      { transform: translate(24px, -10px); }
+      50%      { transform: translate(44px, 4px); }
+      75%      { transform: translate(20px, 12px); }
+    }
+
+    .pvn-slot { animation: pvnSlot 4.0s steps(2, end) infinite; }
+    @keyframes pvnSlot {
+      0%, 49%  { fill: #9ECE6A; }
+      50%, 100%{ fill: #BB9AF7; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pvn-live, .pvn-ball, .pvn-slot { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel shadow -->
+  <path d="M 20,14 H 576 V 18 H 580 V 22 H 582 V 202 H 580 V 206 H 576 V 210 H 20 V 206 H 16 V 202 H 14 V 22 H 16 V 18 H 20 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#pvn-frame)">
+    <rect x="8" y="8" width="568" height="196" fill="#161821" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="166" fill="url(#pvn-grid)" />
+
+    <rect x="8" y="8" width="568" height="30" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="2" fill="#2B314A" shape-rendering="crispEdges" />
+    <rect x="24" y="20" width="6" height="6" fill="#7DCFFF" shape-rendering="crispEdges" />
+    <text x="38" y="27" class="pvn-mono" font-size="10.5" font-weight="700" fill="#9AA2C2" letter-spacing="0.8">04 // SPORTS BOOKING</text>
+    <rect class="pvn-live" x="472" y="20" width="6" height="6" fill="#9ECE6A" shape-rendering="crispEdges" />
+    <text x="558" y="27" class="pvn-mono" font-size="10" font-weight="700" fill="#9ECE6A" text-anchor="end" letter-spacing="0.6">LIVE DEMO ↗</text>
+
+    <!-- Left 8-bit Animated Miniature: Pixel Sports Court & Realtime Slots -->
+    <g>
+      <rect x="24" y="54" width="104" height="104" fill="#121522" stroke="#2F3754" stroke-width="2" shape-rendering="crispEdges" />
+      <g clip-path="url(#pvn-scene)" shape-rendering="crispEdges">
+        <!-- Top realtime slot availability strip -->
+        <rect x="34" y="64" width="16" height="6" fill="#9ECE6A" />
+        <rect x="54" y="64" width="16" height="6" fill="#BB9AF7" />
+        <rect class="pvn-slot" x="74" y="64" width="16" height="6" fill="#9ECE6A" />
+        <rect x="94" y="64" width="24" height="6" fill="#28304A" />
+
+        <!-- Pixel Court Surface -->
+        <rect x="34" y="80" width="84" height="64" fill="#1A2E2B" stroke="#4F8A6B" stroke-width="2" />
+        <!-- Inner turf stripes -->
+        <rect x="48" y="82" width="14" height="60" fill="#1E3531" />
+        <rect x="76" y="82" width="14" height="60" fill="#1E3531" />
+        <rect x="104" y="82" width="12" height="60" fill="#1E3531" />
+
+        <!-- Court Center Line & Penalty Boxes -->
+        <rect x="75" y="80" width="2" height="64" fill="#7DCFFF" opacity="0.65" />
+        <rect x="68" y="104" width="16" height="16" fill="none" stroke="#7DCFFF" stroke-width="2" opacity="0.65" />
+        <rect x="34" y="96" width="12" height="32" fill="none" stroke="#7DCFFF" stroke-width="2" opacity="0.55" />
+        <rect x="106" y="96" width="12" height="32" fill="none" stroke="#7DCFFF" stroke-width="2" opacity="0.55" />
+
+        <!-- Animated Pixel Ball rallying across court -->
+        <g transform="translate(50, 108)">
+          <g class="pvn-ball">
+            <rect x="0" y="0" width="6" height="6" fill="#E0AF68" />
+            <rect x="1" y="1" width="2" height="2" fill="#F7DFAF" />
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <text x="148" y="75" class="pvn-mono" font-size="18" font-weight="800" fill="#E2E6F3" letter-spacing="0.8">VENURA</text>
+    <rect x="148" y="83" width="44" height="3" fill="#7DCFFF" shape-rendering="crispEdges" />
+
+    <text x="148" y="104" class="pvn-mono" font-size="11.8" fill="#9AA2C2">Realtime multi-court sports venue booking app</text>
+    <text x="148" y="122" class="pvn-mono" font-size="11.8" fill="#9AA2C2">with anti-double-booking, Midtrans &amp; admin.</text>
+
+    <g transform="translate(148, 136)" shape-rendering="crispEdges">
+      <rect x="0"   y="0" width="54" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="27"  y="15" class="pvn-mono" font-size="10.5" fill="#7DCFFF" text-anchor="middle">React</text>
+
+      <rect x="62"  y="0" width="48" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="86"  y="15" class="pvn-mono" font-size="10.5" fill="#BB9AF7" text-anchor="middle">Vite</text>
+
+      <rect x="118" y="0" width="76" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="156" y="15" class="pvn-mono" font-size="10.5" fill="#9ECE6A" text-anchor="middle">Supabase</text>
+
+      <rect x="202" y="0" width="74" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="239" y="15" class="pvn-mono" font-size="10.5" fill="#E0AF68" text-anchor="middle">Midtrans</text>
+    </g>
+
+    <line x1="24" y1="173" x2="558" y2="173" stroke="#262C44" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+    <text x="24"  y="192" class="pvn-mono" font-size="10.5" fill="#687194">venuraa.vercel.app</text>
+    <text x="558" y="192" class="pvn-mono" font-size="10.5" font-weight="700" fill="#7DCFFF" text-anchor="end">OPEN LIVE DEMO ▸</text>
+  </g>
+
+  <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="16" y="10" width="552" height="2" fill="#414A6E" opacity="0.65" shape-rendering="crispEdges" />
+</svg>
