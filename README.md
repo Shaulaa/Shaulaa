@@ -33,7 +33,7 @@
   </p>
   <p align="center">
     <a href="https://solarsystem-id.vercel.app/"><img src="projects/solar-system.svg?v=1" width="49%" alt="Solar System — Interactive 3D Simulation"></a>&nbsp;
-    <a href="https://shoal-reef.vercel.app"><img src="projects/shoal.svg?v=1" width="49%" alt="Shoal — Interactive 3D Aquarium"></a>
+    <a href="https://venuraa.vercel.app"><img src="projects/venura.svg?v=1" width="49%" alt="Venura — Realtime Sports Venue Booking"></a>
   </p>
   <p align="center">
     <a href="https://cinevra-khaki.vercel.app"><img src="projects/cinevra.svg?v=1" width="49%" alt="Cinevra — Movie & TV Discovery"></a>&nbsp;
@@ -42,12 +42,12 @@
 
   <!-- More Experiments & Source Repos -->
   <p align="center">
+    <a href="https://github.com/Shaulaa/shoal"><img src="https://img.shields.io/badge/Shoal-3D_Aquarium-1C2030?style=flat-square&labelColor=161821&color=282E47" alt="Shoal"></a>
     <a href="https://github.com/Shaulaa/eighty-six"><img src="https://img.shields.io/badge/86_Eighty--Six-GSAP-1C2030?style=flat-square&labelColor=161821&color=282E47" alt="86 Eighty-Six"></a>
     <a href="https://github.com/Shaulaa/retro-stack"><img src="https://img.shields.io/badge/Retro_Stack-Arcade_Game-1C2030?style=flat-square&labelColor=161821&color=282E47" alt="Retro Stack"></a>
     <a href="https://github.com/Shaulaa/ventora-coffe"><img src="https://img.shields.io/badge/Ventora_Coffee-Next.js-1C2030?style=flat-square&labelColor=161821&color=282E47" alt="Ventora Coffee"></a>
     <a href="https://github.com/Shaulaa/velvid"><img src="https://img.shields.io/badge/Velvid-Node.js_Tool-1C2030?style=flat-square&labelColor=161821&color=282E47" alt="Velvid"></a>
     <a href="https://github.com/Shaulaa/data-mining"><img src="https://img.shields.io/badge/Data_Mining-Python-1C2030?style=flat-square&labelColor=161821&color=282E47" alt="Data Mining"></a>
-    <a href="https://github.com/Shaulaa/health-outcome-prediction.ipynb"><img src="https://img.shields.io/badge/Health_ML-Scikit--learn-1C2030?style=flat-square&labelColor=161821&color=282E47" alt="Health Outcome Prediction"></a>
   </p>
 
   <br>
