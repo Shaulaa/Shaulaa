@@ -1,0 +1,465 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" role="img" aria-labelledby="bn-title bn-desc">
+  <title id="bn-title">Rafif Shula Syandana — Muted Night Pixel Hero Banner</title>
+  <desc id="bn-desc">Animated pixel-art GitHub profile hero banner for Rafif Shula Syandana (@Shaulaa), Informatics student and web developer exploring interactive animations and real-time 3D with Three.js and WebGL.</desc>
+
+  <defs>
+    <!-- Subtle pixel dot-matrix grid -->
+    <pattern id="bn-dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#282D45" />
+    </pattern>
+
+    <!-- Subtle horizontal CRT micro-lines -->
+    <pattern id="bn-crt-lines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="4" height="1" fill="#0D0F17" opacity="0.18" />
+    </pattern>
+
+    <!-- Pixel-notched outer frame clip -->
+    <clipPath id="bn-frame-clip">
+      <path d="M 16,8 H 1184 V 12 H 1188 V 16 H 1192 V 420 H 1188 V 424 H 1184 V 428 H 16 V 424 H 12 V 420 H 8 V 16 H 12 V 12 H 16 Z" />
+    </clipPath>
+
+    <!-- Calm muted shimmer gradient for Display Name -->
+    <linearGradient id="bn-name-grad" x1="-100%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#E2E6F3" />
+      <stop offset="28%" stop-color="#7DCFFF" />
+      <stop offset="50%" stop-color="#BB9AF7" />
+      <stop offset="72%" stop-color="#7DCFFF" />
+      <stop offset="100%" stop-color="#E2E6F3" />
+      <animate attributeName="x1" values="-100%;0%;-100%" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="200%;300%;200%" dur="9s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Subtle scanline sweep gradient -->
+    <linearGradient id="bn-scan-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7DCFFF" stop-opacity="0" />
+      <stop offset="48%" stop-color="#7DCFFF" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#7DCFFF" stop-opacity="0.16" />
+      <stop offset="52%" stop-color="#7DCFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#7DCFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Generous typing reveal clipPaths (height=30px for zero descender clipping across OSes) -->
+    <clipPath id="bn-clip-1"><rect class="bn-type bn-t1" x="680" y="115" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-2"><rect class="bn-type bn-t2" x="680" y="137" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-3"><rect class="bn-type bn-t3" x="680" y="159" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-4"><rect class="bn-type bn-t4" x="680" y="181" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-5"><rect class="bn-type bn-t5" x="680" y="203" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-6"><rect class="bn-type bn-t6" x="680" y="225" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-7"><rect class="bn-type bn-t7" x="680" y="247" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-8"><rect class="bn-type bn-t8" x="680" y="269" width="452" height="30" /></clipPath>
+    <clipPath id="bn-clip-9"><rect class="bn-type bn-t9" x="680" y="313" width="452" height="30" /></clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .bn-mono {
+      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+
+    /* Gentle pulsing status pixel */
+    .bn-status-dot {
+      animation: bnStatusPulse 2.6s steps(2, end) infinite;
+    }
+    @keyframes bnStatusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    /* Twinkling pixel stars */
+    .bn-star-1 { animation: bnTwinkle 4.2s steps(2, end) infinite; }
+    .bn-star-2 { animation: bnTwinkle 5.6s steps(2, end) 1.4s infinite; }
+    .bn-star-3 { animation: bnTwinkle 3.8s steps(2, end) 0.7s infinite; }
+    @keyframes bnTwinkle {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.22; }
+    }
+
+    /* Subtle CRT scanline sweep */
+    .bn-scanline {
+      animation: bnScan 9s linear infinite;
+    }
+    @keyframes bnScan {
+      0%   { transform: translateY(36px); opacity: 0; }
+      8%   { opacity: 1; }
+      88%  { opacity: 1; }
+      100% { transform: translateY(424px); opacity: 0; }
+    }
+
+    /* Cycling role headlines (static fallback shows Role 1 only) */
+    .bn-role-1 { opacity: 1; animation: bnRole1 12s ease-in-out infinite; }
+    .bn-role-2 { opacity: 0; animation: bnRole2 12s ease-in-out infinite; }
+    .bn-role-3 { opacity: 0; animation: bnRole3 12s ease-in-out infinite; }
+
+    @keyframes bnRole1 {
+      0%, 29%   { opacity: 1; transform: translateY(0px); }
+      33%, 96%  { opacity: 0; transform: translateY(-4px); }
+      100%      { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes bnRole2 {
+      0%, 31%   { opacity: 0; transform: translateY(4px); }
+      35%, 62%  { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes bnRole3 {
+      0%, 64%   { opacity: 0; transform: translateY(4px); }
+      68%, 95%  { opacity: 1; transform: translateY(0px); }
+      100%      { opacity: 0; transform: translateY(-4px); }
+    }
+
+    /* Line-by-line code reveal (16s calm loop: snaps into typing fast, holds readable 11s) */
+    .bn-type {
+      transform-origin: 680px 0px;
+      transform: scaleX(1);
+    }
+    .bn-t1 { animation: bnLine1 16s steps(22, end) infinite; }
+    .bn-t2 { animation: bnLine2 16s steps(26, end) infinite; }
+    .bn-t3 { animation: bnLine3 16s steps(28, end) infinite; }
+    .bn-t4 { animation: bnLine4 16s steps(34, end) infinite; }
+    .bn-t5 { animation: bnLine5 16s steps(30, end) infinite; }
+    .bn-t6 { animation: bnLine6 16s steps(28, end) infinite; }
+    .bn-t7 { animation: bnLine7 16s steps(30, end) infinite; }
+    .bn-t8 { animation: bnLine8 16s steps(6, end)  infinite; }
+    .bn-t9 { animation: bnLine9 16s steps(28, end) infinite; }
+
+    @keyframes bnLine1 { 0%     { transform: scaleX(0.18); } 4%,  95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0.18); } }
+    @keyframes bnLine2 { 0%, 3% { transform: scaleX(0); }    7%,  95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnLine3 { 0%, 7% { transform: scaleX(0); }    11%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnLine4 { 0%, 11%{ transform: scaleX(0); }    16%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnLine5 { 0%, 16%{ transform: scaleX(0); }    20%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnLine6 { 0%, 20%{ transform: scaleX(0); }    24%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnLine7 { 0%, 24%{ transform: scaleX(0); }    28%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnLine8 { 0%, 28%{ transform: scaleX(0); }    30%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnLine9 { 0%, 31%{ transform: scaleX(0); }    36%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+
+    /* Retro stepped block cursor */
+    .bn-cursor {
+      animation: bnBlink 1.1s steps(2, end) infinite;
+    }
+    @keyframes bnBlink {
+      0%, 49%  { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    /* Pixel coffee cup gentle steam */
+    .bn-steam-1 { animation: bnSteam 2.4s steps(3, end) infinite; }
+    .bn-steam-2 { animation: bnSteam 2.4s steps(3, end) 1.2s infinite; }
+    @keyframes bnSteam {
+      0%   { transform: translateY(2px); opacity: 0; }
+      40%  { transform: translateY(0px); opacity: 0.85; }
+      100% { transform: translateY(-4px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bn-status-dot, .bn-star-1, .bn-star-2, .bn-star-3,
+      .bn-scanline, .bn-role-1, .bn-role-2, .bn-role-3,
+      .bn-type, .bn-cursor, .bn-steam-1, .bn-steam-2 {
+        animation: none !important;
+      }
+      .bn-role-1 { opacity: 1 !important; transform: none !important; }
+      .bn-role-2, .bn-role-3 { opacity: 0 !important; }
+      .bn-type { transform: scaleX(1) !important; }
+      .bn-scanline { opacity: 0 !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel drop shadow -->
+  <path d="M 22,14 H 1190 V 18 H 1194 V 22 H 1198 V 426 H 1194 V 430 H 1190 V 434 H 22 V 430 H 18 V 426 H 14 V 22 H 18 V 18 H 22 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <!-- Main clipped pixel window -->
+  <g clip-path="url(#bn-frame-clip)">
+    <!-- Base canvas -->
+    <rect x="8" y="8" width="1184" height="420" fill="#161821" shape-rendering="crispEdges" />
+    <rect x="8" y="50" width="1184" height="378" fill="url(#bn-dot-grid)" />
+
+    <!-- Subtle pixel horizon skyline silhouette at very bottom -->
+    <g fill="#1B1F2E" shape-rendering="crispEdges">
+      <rect x="8" y="410" width="1184" height="18" />
+      <rect x="28" y="396" width="36" height="14" />
+      <rect x="72" y="402" width="24" height="8" />
+      <rect x="128" y="390" width="44" height="20" />
+      <rect x="180" y="398" width="28" height="12" />
+      <rect x="244" y="394" width="52" height="16" />
+      <rect x="332" y="388" width="32" height="22" />
+      <rect x="372" y="398" width="40" height="12" />
+      <rect x="460" y="392" width="48" height="18" />
+      <rect x="524" y="400" width="36" height="10" />
+      <rect x="576" y="386" width="36" height="24" />
+      <rect x="1156" y="396" width="28" height="14" />
+    </g>
+    <!-- Tiny quiet lit skyline windows -->
+    <g shape-rendering="crispEdges" opacity="0.45">
+      <rect x="138" y="398" width="4" height="4" fill="#E0AF68" />
+      <rect x="148" y="398" width="4" height="4" fill="#7DCFFF" />
+      <rect x="342" y="396" width="4" height="4" fill="#BB9AF7" />
+      <rect x="476" y="400" width="4" height="4" fill="#E0AF68" />
+      <rect x="588" y="394" width="4" height="4" fill="#7DCFFF" />
+    </g>
+
+    <!-- Quiet pixel night sky motif (crescent moon + twinkling stars) -->
+    <g shape-rendering="crispEdges">
+      <!-- 8-bit Pixel Crescent Moon (4px grid) -->
+      <g transform="translate(534, 72)" opacity="0.88">
+        <rect x="12" y="0"  width="12" height="4" fill="#E0AF68" />
+        <rect x="4"  y="4"  width="12" height="4" fill="#E0AF68" />
+        <rect x="0"  y="8"  width="12" height="4" fill="#E0AF68" />
+        <rect x="0"  y="12" width="8"  height="8" fill="#E0AF68" />
+        <rect x="4"  y="20" width="12" height="4" fill="#E0AF68" />
+        <rect x="12" y="24" width="16" height="4" fill="#E0AF68" />
+        <rect x="20" y="20" width="8"  height="4" fill="#C99A58" />
+        <rect x="8"  y="8"  width="4"  height="4" fill="#F2CE91" />
+      </g>
+      <!-- Pixel twinkle stars -->
+      <g class="bn-star-1" fill="#7DCFFF">
+        <rect x="498" y="84" width="2" height="6" />
+        <rect x="496" y="86" width="6" height="2" />
+      </g>
+      <g class="bn-star-2" fill="#BB9AF7">
+        <rect x="576" y="106" width="2" height="6" />
+        <rect x="574" y="108" width="6" height="2" />
+      </g>
+      <g class="bn-star-3" fill="#E2E6F3">
+        <rect x="520" y="114" width="2" height="2" />
+        <rect x="478" y="104" width="2" height="2" />
+        <rect x="588" y="76"  width="2" height="2" />
+      </g>
+    </g>
+
+    <!-- Top Window Bar -->
+    <rect x="8" y="8" width="1184" height="42" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="50" width="1184" height="2" fill="#2C324B" shape-rendering="crispEdges" />
+
+    <!-- Pixel Window Controls -->
+    <g shape-rendering="crispEdges">
+      <rect x="30" y="24" width="10" height="10" fill="#E06C75" />
+      <rect x="30" y="24" width="10" height="2"  fill="#ED8A92" />
+      <rect x="50" y="24" width="10" height="10" fill="#E0AF68" />
+      <rect x="50" y="24" width="10" height="2"  fill="#EBC48A" />
+      <rect x="70" y="24" width="10" height="10" fill="#9ECE6A" />
+      <rect x="70" y="24" width="10" height="2"  fill="#B6DD8A" />
+    </g>
+
+    <!-- Terminal Window Path -->
+    <text x="102" y="34" class="bn-mono" font-size="12.5" fill="#828BAE" letter-spacing="0.4">~/Shaulaa/profile.sh</text>
+
+    <!-- Live Status Pill (Pixel-notched, balanced padding) -->
+    <g shape-rendering="crispEdges">
+      <path d="M 1018,18 H 1166 V 20 H 1168 V 38 H 1166 V 40 H 1018 V 38 H 1016 V 20 H 1018 Z" fill="#141620" stroke="#2F3651" stroke-width="2" />
+      <rect class="bn-status-dot" x="1030" y="26" width="6" height="6" fill="#9ECE6A" />
+    </g>
+    <text x="1044" y="33" class="bn-mono" font-size="11" font-weight="700" fill="#9ECE6A" letter-spacing="1.0">OPEN TO COLLAB</text>
+
+    <!-- LEFT COLUMN: Identity & Bio -->
+    <g>
+      <!-- Prompt line -->
+      <rect x="52" y="88" width="6" height="14" fill="#7DCFFF" shape-rendering="crispEdges" />
+      <text x="68" y="100" class="bn-mono" font-size="13.5" fill="#7DCFFF" font-weight="600">$</text>
+      <text x="84" y="100" class="bn-mono" font-size="13.5" fill="#8E96B8">whoami --verbose</text>
+
+      <!-- Display Name with hard pixel shadow + muted animated shimmer -->
+      <text x="55" y="164" class="bn-mono" font-size="42" font-weight="800" fill="#0C0E16" letter-spacing="1.8">RAFIF SYANDANA</text>
+      <text x="52" y="161" class="bn-mono" font-size="42" font-weight="800" fill="url(#bn-name-grad)" letter-spacing="1.8">RAFIF SYANDANA</text>
+
+      <!-- Pixel accent underline bar -->
+      <g shape-rendering="crispEdges">
+        <rect x="52"  y="176" width="68" height="4" fill="#7DCFFF" />
+        <rect x="126" y="176" width="32" height="4" fill="#BB9AF7" />
+        <rect x="164" y="176" width="10" height="4" fill="#3B4261" />
+        <rect x="180" y="176" width="4"  height="4" fill="#3B4261" />
+      </g>
+
+      <!-- Cycling Role Headlines -->
+      <g transform="translate(52, 212)">
+        <!-- Pixel arrow marker -->
+        <g fill="#BB9AF7" shape-rendering="crispEdges">
+          <rect x="0" y="-11" width="3" height="9" />
+          <rect x="3" y="-9"  width="3" height="5" />
+          <rect x="6" y="-7"  width="3" height="2" />
+        </g>
+        <text x="18" y="-2" class="bn-mono bn-role-1" font-size="15.5" font-weight="600" fill="#D5DAF0">Web Developer &amp; Informatics Student</text>
+        <text x="18" y="-2" class="bn-mono bn-role-2" font-size="15.5" font-weight="600" fill="#D5DAF0">Interactive 3D · Three.js &amp; WebGL</text>
+        <text x="18" y="-2" class="bn-mono bn-role-3" font-size="15.5" font-weight="600" fill="#D5DAF0">Motion Craft · GSAP, React &amp; Python</text>
+      </g>
+
+      <!-- Value Proposition -->
+      <text x="52" y="250" class="bn-mono" font-size="13.5" fill="#949BB8">Building interactive web apps, animations, and real-time</text>
+      <text x="52" y="272" class="bn-mono" font-size="13.5" fill="#949BB8">3D worlds on the web. Code, coffee, debug, repeat.</text>
+
+      <!-- Pixel Meta Chips -->
+      <g transform="translate(52, 304)">
+        <!-- Chip 1: Location -->
+        <g>
+          <path d="M 4,0 H 176 V 4 H 180 V 28 H 176 V 32 H 4 V 28 H 0 V 4 H 4 Z" fill="#1D2132" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+          <!-- Pixel pin icon -->
+          <g fill="#7DCFFF" shape-rendering="crispEdges" transform="translate(13, 9)">
+            <rect x="2" y="0" width="6" height="2" />
+            <rect x="0" y="2" width="10" height="4" />
+            <rect x="4" y="3" width="2" height="2" fill="#1D2132" />
+            <rect x="2" y="6" width="6" height="2" />
+            <rect x="4" y="8" width="2" height="4" />
+          </g>
+          <text x="31" y="20" class="bn-mono" font-size="11.5" fill="#C8CEE6">South Jakarta, ID</text>
+        </g>
+
+        <!-- Chip 2: Primary Stack -->
+        <g transform="translate(192, 0)">
+          <path d="M 4,0 H 174 V 4 H 178 V 28 H 174 V 32 H 4 V 28 H 0 V 4 H 4 Z" fill="#1D2132" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+          <!-- Pixel code brackets icon -->
+          <g fill="#BB9AF7" shape-rendering="crispEdges" transform="translate(13, 10)">
+            <rect x="2" y="0" width="2" height="2" />
+            <rect x="0" y="2" width="2" height="4" />
+            <rect x="2" y="6" width="2" height="2" />
+            <rect x="8" y="0" width="2" height="2" />
+            <rect x="10" y="2" width="2" height="4" />
+            <rect x="8" y="6" width="2" height="2" />
+          </g>
+          <text x="33" y="20" class="bn-mono" font-size="11.5" fill="#C8CEE6">Three.js · TS · JS</text>
+        </g>
+
+        <!-- Chip 3: Portfolio -->
+        <g transform="translate(382, 0)">
+          <path d="M 4,0 H 150 V 4 H 154 V 28 H 150 V 32 H 4 V 28 H 0 V 4 H 4 Z" fill="#1D2132" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+          <!-- Pixel spark icon -->
+          <g fill="#E0AF68" shape-rendering="crispEdges" transform="translate(13, 9)">
+            <rect x="4" y="0" width="2" height="10" />
+            <rect x="0" y="4" width="10" height="2" />
+            <rect x="2" y="2" width="6" height="6" opacity="0.45" />
+          </g>
+          <text x="31" y="20" class="bn-mono" font-size="11.5" fill="#C8CEE6">syandana.my.id</text>
+        </g>
+      </g>
+
+      <!-- Subtle Pixel Footer Metadata -->
+      <line x1="52" y1="364" x2="588" y2="364" stroke="#282E47" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+      <text x="52" y="388" class="bn-mono" font-size="11" fill="#5D6689" letter-spacing="0.8">INFORMATICS · WEB &amp; 3D</text>
+      <text x="234" y="388" class="bn-mono" font-size="11" fill="#3B4261">/</text>
+      <text x="252" y="388" class="bn-mono" font-size="11" fill="#5D6689" letter-spacing="0.8">STILL LEARNING, STILL BUILDING</text>
+    </g>
+
+    <!-- RIGHT COLUMN: Minimalist Pixel Code Editor -->
+    <g>
+      <!-- Editor hard pixel shadow -->
+      <path d="M 642,80 H 1152 V 84 H 1156 V 394 H 1152 V 398 H 642 V 394 H 638 V 84 H 642 Z" fill="#0C0E16" shape-rendering="crispEdges" />
+
+      <!-- Editor body -->
+      <path d="M 636,74 H 1146 V 78 H 1150 V 388 H 1146 V 392 H 636 V 388 H 632 V 78 H 636 Z" fill="#191B28" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+
+      <!-- Editor tab header -->
+      <rect x="634" y="76" width="514" height="32" fill="#1E2233" shape-rendering="crispEdges" />
+      <rect x="634" y="108" width="514" height="2" fill="#2A304A" shape-rendering="crispEdges" />
+
+      <!-- Active Tab: profile.ts -->
+      <rect x="646" y="80" width="136" height="30" fill="#191B28" shape-rendering="crispEdges" />
+      <rect x="646" y="80" width="136" height="2"  fill="#7DCFFF" shape-rendering="crispEdges" />
+      <rect x="658" y="90" width="10"  height="10" fill="#7DCFFF" shape-rendering="crispEdges" />
+      <text x="676" y="99" class="bn-mono" font-size="12" fill="#E2E6F3">profile.ts</text>
+
+      <!-- Inactive Tab -->
+      <text x="802" y="99" class="bn-mono" font-size="12" fill="#636C90">stack.json</text>
+      <text x="1096" y="99" class="bn-mono" font-size="11" fill="#525A7A">UTF-8</text>
+
+      <!-- Gutter separator -->
+      <rect x="670" y="110" width="2" height="252" fill="#23283D" shape-rendering="crispEdges" />
+
+      <!-- Line numbers (uniform 22px line-height) -->
+      <g class="bn-mono" font-size="12" fill="#4B5374" text-anchor="end">
+        <text x="662" y="134">01</text>
+        <text x="662" y="156">02</text>
+        <text x="662" y="178">03</text>
+        <text x="662" y="200">04</text>
+        <text x="662" y="222">05</text>
+        <text x="662" y="244">06</text>
+        <text x="662" y="266">07</text>
+        <text x="662" y="288">08</text>
+        <text x="662" y="310">09</text>
+        <text x="662" y="332">10</text>
+      </g>
+
+      <!-- Syntax-highlighted typing code lines (explicit indentation via x=700) -->
+      <g class="bn-mono" font-size="13">
+        <g clip-path="url(#bn-clip-1)">
+          <text x="684" y="134">
+            <tspan fill="#BB9AF7">const</tspan><tspan fill="#E2E6F3"> rafif </tspan><tspan fill="#7DCFFF">=</tspan><tspan fill="#8E96B8"> {</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-2)">
+          <text x="700" y="156">
+            <tspan fill="#7DCFFF">handle</tspan><tspan fill="#8E96B8">: </tspan><tspan fill="#9ECE6A">"@Shaulaa"</tspan><tspan fill="#8E96B8">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-3)">
+          <text x="700" y="178">
+            <tspan fill="#7DCFFF">role</tspan><tspan fill="#8E96B8">:   </tspan><tspan fill="#9ECE6A">"Web &amp; 3D Developer"</tspan><tspan fill="#8E96B8">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-4)">
+          <text x="700" y="200">
+            <tspan fill="#7DCFFF">stack</tspan><tspan fill="#8E96B8">:  [</tspan><tspan fill="#E0AF68">"JS"</tspan><tspan fill="#8E96B8">, </tspan><tspan fill="#E0AF68">"TS"</tspan><tspan fill="#8E96B8">, </tspan><tspan fill="#E0AF68">"Three.js"</tspan><tspan fill="#8E96B8">, </tspan><tspan fill="#E0AF68">"GSAP"</tspan><tspan fill="#8E96B8">],</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-5)">
+          <text x="700" y="222">
+            <tspan fill="#7DCFFF">more</tspan><tspan fill="#8E96B8">:   [</tspan><tspan fill="#9ECE6A">"React"</tspan><tspan fill="#8E96B8">, </tspan><tspan fill="#9ECE6A">"Next.js"</tspan><tspan fill="#8E96B8">, </tspan><tspan fill="#9ECE6A">"Python"</tspan><tspan fill="#8E96B8">],</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-6)">
+          <text x="700" y="244">
+            <tspan fill="#7DCFFF">world</tspan><tspan fill="#8E96B8">:  </tspan><tspan fill="#9ECE6A">"syandana.my.id"</tspan><tspan fill="#8E96B8">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-7)">
+          <text x="700" y="266">
+            <tspan fill="#7DCFFF">motto</tspan><tspan fill="#8E96B8">:  </tspan><tspan fill="#9ECE6A">"code, coffee, repeat"</tspan><tspan fill="#8E96B8">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-8)">
+          <text x="684" y="288">
+            <tspan fill="#8E96B8">};</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bn-clip-9)">
+          <text x="684" y="332">
+            <tspan fill="#BB9AF7">export default</tspan><tspan fill="#7DCFFF"> build</tspan><tspan fill="#8E96B8">(</tspan><tspan fill="#E2E6F3">rafif</tspan><tspan fill="#8E96B8">);</tspan>
+          </text>
+        </g>
+      </g>
+
+      <!-- Blinking crisp pixel block cursor -->
+      <rect class="bn-cursor" x="908" y="320" width="8" height="15" fill="#7DCFFF" shape-rendering="crispEdges" />
+
+      <!-- Editor Bottom Status Bar -->
+      <rect x="634" y="362" width="514" height="28" fill="#1E2233" shape-rendering="crispEdges" />
+      <rect x="634" y="362" width="514" height="2" fill="#2A304A" shape-rendering="crispEdges" />
+
+      <!-- Git branch mini pixel icon -->
+      <g fill="#BB9AF7" shape-rendering="crispEdges" transform="translate(648, 371)">
+        <rect x="0" y="0" width="4" height="4" />
+        <rect x="1" y="4" width="2" height="6" />
+        <rect x="6" y="4" width="4" height="4" />
+        <rect x="3" y="6" width="3" height="2" />
+      </g>
+      <text x="664" y="380" class="bn-mono" font-size="11" fill="#BB9AF7">main</text>
+      <text x="708" y="380" class="bn-mono" font-size="11" fill="#9ECE6A">✓ clean build</text>
+      <text x="1028" y="380" class="bn-mono" font-size="11" fill="#6E779B">Ln 10, Col 29</text>
+
+      <!-- Tiny Animated Pixel Coffee Cup -->
+      <g transform="translate(1122, 367)" shape-rendering="crispEdges">
+        <rect class="bn-steam-1" x="2" y="-4" width="2" height="4" fill="#949BB8" />
+        <rect class="bn-steam-2" x="6" y="-5" width="2" height="4" fill="#7DCFFF" />
+        <rect x="0"  y="2" width="10" height="10" fill="#E2E6F3" />
+        <rect x="2"  y="4" width="6"  height="4"  fill="#8C6242" />
+        <rect x="10" y="4" width="3"  height="2"  fill="#E2E6F3" />
+        <rect x="12" y="6" width="2"  height="4"  fill="#E2E6F3" />
+        <rect x="10" y="10" width="3" height="2"  fill="#E2E6F3" />
+        <rect x="0"  y="12" width="10" height="2" fill="#949BB8" />
+      </g>
+    </g>
+
+    <!-- Ultra-subtle CRT scanline texture overlay & gentle laser sweep -->
+    <rect x="8" y="52" width="1184" height="376" fill="url(#bn-crt-lines)" pointer-events="none" />
+    <rect class="bn-scanline" x="8" y="0" width="1184" height="26" fill="url(#bn-scan-grad)" pointer-events="none" />
+  </g>
+
+  <!-- Crisp Pixel-Stepped Outer Border -->
+  <path d="M 16,8 H 1184 V 12 H 1188 V 16 H 1192 V 420 H 1188 V 424 H 1184 V 428 H 16 V 424 H 12 V 420 H 8 V 16 H 12 V 12 H 16 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <!-- Top pixel highlight bevel -->
+  <rect x="18" y="10" width="1164" height="2" fill="#414A6E" opacity="0.7" shape-rendering="crispEdges" />
+</svg>

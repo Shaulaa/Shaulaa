@@ -1,0 +1,409 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" role="img" aria-labelledby="bnl-title bnl-desc">
+  <title id="bnl-title">Rafif Shula Syandana — Paper Pixel Hero Banner (Light Mode)</title>
+  <desc id="bnl-desc">Animated pixel-art GitHub profile hero banner in light mode for Rafif Shula Syandana (@Shaulaa), Informatics student and web developer building interactive 3D and web experiences.</desc>
+
+  <defs>
+    <!-- Subtle pixel dot-matrix grid -->
+    <pattern id="bnl-dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#D4DAE8" />
+    </pattern>
+
+    <!-- Pixel-notched outer frame clip -->
+    <clipPath id="bnl-frame-clip">
+      <path d="M 16,8 H 1184 V 12 H 1188 V 16 H 1192 V 420 H 1188 V 424 H 1184 V 428 H 16 V 424 H 12 V 420 H 8 V 16 H 12 V 12 H 16 Z" />
+    </clipPath>
+
+    <!-- Calm light-mode shimmer gradient for Display Name -->
+    <linearGradient id="bnl-name-grad" x1="-100%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#1F2335" />
+      <stop offset="28%" stop-color="#2E7DE9" />
+      <stop offset="50%" stop-color="#7847BD" />
+      <stop offset="72%" stop-color="#2E7DE9" />
+      <stop offset="100%" stop-color="#1F2335" />
+      <animate attributeName="x1" values="-100%;0%;-100%" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="200%;300%;200%" dur="9s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Subtle scanline sweep gradient -->
+    <linearGradient id="bnl-scan-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2E7DE9" stop-opacity="0" />
+      <stop offset="48%" stop-color="#2E7DE9" stop-opacity="0.04" />
+      <stop offset="50%" stop-color="#2E7DE9" stop-opacity="0.12" />
+      <stop offset="52%" stop-color="#2E7DE9" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#2E7DE9" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Generous typing reveal clipPaths (height=30px for zero descender clipping) -->
+    <clipPath id="bnl-clip-1"><rect class="bnl-type bnl-t1" x="680" y="115" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-2"><rect class="bnl-type bnl-t2" x="680" y="137" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-3"><rect class="bnl-type bnl-t3" x="680" y="159" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-4"><rect class="bnl-type bnl-t4" x="680" y="181" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-5"><rect class="bnl-type bnl-t5" x="680" y="203" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-6"><rect class="bnl-type bnl-t6" x="680" y="225" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-7"><rect class="bnl-type bnl-t7" x="680" y="247" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-8"><rect class="bnl-type bnl-t8" x="680" y="269" width="452" height="30" /></clipPath>
+    <clipPath id="bnl-clip-9"><rect class="bnl-type bnl-t9" x="680" y="313" width="452" height="30" /></clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .bnl-mono {
+      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+
+    .bnl-status-dot {
+      animation: bnlStatusPulse 2.6s steps(2, end) infinite;
+    }
+    @keyframes bnlStatusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    /* Gentle drifting pixel cloud */
+    .bnl-cloud {
+      animation: bnlDrift 14s steps(12, end) infinite alternate;
+    }
+    @keyframes bnlDrift {
+      0%   { transform: translateX(0px); }
+      100% { transform: translateX(14px); }
+    }
+
+    .bnl-scanline {
+      animation: bnlScan 9s linear infinite;
+    }
+    @keyframes bnlScan {
+      0%   { transform: translateY(36px); opacity: 0; }
+      8%   { opacity: 1; }
+      88%  { opacity: 1; }
+      100% { transform: translateY(424px); opacity: 0; }
+    }
+
+    .bnl-role-1 { opacity: 1; animation: bnlRole1 12s ease-in-out infinite; }
+    .bnl-role-2 { opacity: 0; animation: bnlRole2 12s ease-in-out infinite; }
+    .bnl-role-3 { opacity: 0; animation: bnlRole3 12s ease-in-out infinite; }
+
+    @keyframes bnlRole1 {
+      0%, 29%   { opacity: 1; transform: translateY(0px); }
+      33%, 96%  { opacity: 0; transform: translateY(-4px); }
+      100%      { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes bnlRole2 {
+      0%, 31%   { opacity: 0; transform: translateY(4px); }
+      35%, 62%  { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    @keyframes bnlRole3 {
+      0%, 64%   { opacity: 0; transform: translateY(4px); }
+      68%, 95%  { opacity: 1; transform: translateY(0px); }
+      100%      { opacity: 0; transform: translateY(-4px); }
+    }
+
+    .bnl-type {
+      transform-origin: 680px 0px;
+      transform: scaleX(1);
+    }
+    .bnl-t1 { animation: bnlLine1 16s steps(22, end) infinite; }
+    .bnl-t2 { animation: bnlLine2 16s steps(26, end) infinite; }
+    .bnl-t3 { animation: bnlLine3 16s steps(28, end) infinite; }
+    .bnl-t4 { animation: bnlLine4 16s steps(34, end) infinite; }
+    .bnl-t5 { animation: bnlLine5 16s steps(30, end) infinite; }
+    .bnl-t6 { animation: bnlLine6 16s steps(28, end) infinite; }
+    .bnl-t7 { animation: bnlLine7 16s steps(30, end) infinite; }
+    .bnl-t8 { animation: bnlLine8 16s steps(6, end)  infinite; }
+    .bnl-t9 { animation: bnlLine9 16s steps(28, end) infinite; }
+
+    @keyframes bnlLine1 { 0%     { transform: scaleX(0.18); } 4%,  95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0.18); } }
+    @keyframes bnlLine2 { 0%, 3% { transform: scaleX(0); }    7%,  95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnlLine3 { 0%, 7% { transform: scaleX(0); }    11%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnlLine4 { 0%, 11%{ transform: scaleX(0); }    16%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnlLine5 { 0%, 16%{ transform: scaleX(0); }    20%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnlLine6 { 0%, 20%{ transform: scaleX(0); }    24%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnlLine7 { 0%, 24%{ transform: scaleX(0); }    28%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnlLine8 { 0%, 28%{ transform: scaleX(0); }    30%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+    @keyframes bnlLine9 { 0%, 31%{ transform: scaleX(0); }    36%, 95% { transform: scaleX(1); } 98%, 100% { transform: scaleX(0); } }
+
+    .bnl-cursor {
+      animation: bnlBlink 1.1s steps(2, end) infinite;
+    }
+    @keyframes bnlBlink {
+      0%, 49%  { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .bnl-steam-1 { animation: bnlSteam 2.4s steps(3, end) infinite; }
+    .bnl-steam-2 { animation: bnlSteam 2.4s steps(3, end) 1.2s infinite; }
+    @keyframes bnlSteam {
+      0%   { transform: translateY(2px); opacity: 0; }
+      40%  { transform: translateY(0px); opacity: 0.75; }
+      100% { transform: translateY(-4px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bnl-status-dot, .bnl-cloud, .bnl-scanline,
+      .bnl-role-1, .bnl-role-2, .bnl-role-3,
+      .bnl-type, .bnl-cursor, .bnl-steam-1, .bnl-steam-2 {
+        animation: none !important;
+      }
+      .bnl-role-1 { opacity: 1 !important; transform: none !important; }
+      .bnl-role-2, .bnl-role-3 { opacity: 0 !important; }
+      .bnl-type { transform: scaleX(1) !important; }
+      .bnl-scanline { opacity: 0 !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel drop shadow -->
+  <path d="M 22,14 H 1190 V 18 H 1194 V 22 H 1198 V 426 H 1194 V 430 H 1190 V 434 H 22 V 430 H 18 V 426 H 14 V 22 H 18 V 18 H 22 Z" fill="#D1D7E7" shape-rendering="crispEdges" />
+
+  <!-- Main clipped pixel window -->
+  <g clip-path="url(#bnl-frame-clip)">
+    <rect x="8" y="8" width="1184" height="420" fill="#F4F5FA" shape-rendering="crispEdges" />
+    <rect x="8" y="50" width="1184" height="378" fill="url(#bnl-dot-grid)" />
+
+    <!-- Subtle pixel skyline silhouette at bottom -->
+    <g fill="#E7EBF5" shape-rendering="crispEdges">
+      <rect x="8" y="410" width="1184" height="18" />
+      <rect x="28" y="396" width="36" height="14" />
+      <rect x="72" y="402" width="24" height="8" />
+      <rect x="128" y="390" width="44" height="20" />
+      <rect x="180" y="398" width="28" height="12" />
+      <rect x="244" y="394" width="52" height="16" />
+      <rect x="332" y="388" width="32" height="22" />
+      <rect x="372" y="398" width="40" height="12" />
+      <rect x="460" y="392" width="48" height="18" />
+      <rect x="524" y="400" width="36" height="10" />
+      <rect x="576" y="386" width="36" height="24" />
+      <rect x="1156" y="396" width="28" height="14" />
+    </g>
+
+    <!-- Daylight pixel sun + gentle drifting pixel cloud -->
+    <g shape-rendering="crispEdges">
+      <g transform="translate(544, 72)" opacity="0.85">
+        <rect x="8"  y="0"  width="4"  height="4"  fill="#D29922" />
+        <rect x="4"  y="6"  width="12" height="12" fill="#E0AF68" />
+        <rect x="0"  y="10" width="4"  height="4"  fill="#D29922" />
+        <rect x="16" y="10" width="4"  height="4"  fill="#D29922" />
+        <rect x="8"  y="20" width="4"  height="4"  fill="#D29922" />
+      </g>
+      <g class="bnl-cloud" transform="translate(492, 92)" fill="#D2DAEC">
+        <rect x="8"  y="0" width="20" height="4" />
+        <rect x="4"  y="4" width="32" height="4" />
+        <rect x="0"  y="8" width="40" height="6" />
+        <rect x="10" y="2" width="14" height="2" fill="#E6EBF7" />
+      </g>
+    </g>
+
+    <!-- Top Window Bar -->
+    <rect x="8" y="8" width="1184" height="42" fill="#E9EDF6" shape-rendering="crispEdges" />
+    <rect x="8" y="50" width="1184" height="2" fill="#CBD2E4" shape-rendering="crispEdges" />
+
+    <!-- Pixel Window Controls -->
+    <g shape-rendering="crispEdges">
+      <rect x="30" y="24" width="10" height="10" fill="#D15660" />
+      <rect x="50" y="24" width="10" height="10" fill="#C99238" />
+      <rect x="70" y="24" width="10" height="10" fill="#529153" />
+    </g>
+
+    <text x="102" y="34" class="bnl-mono" font-size="12.5" fill="#5C6484" letter-spacing="0.4">~/Shaulaa/profile.sh</text>
+
+    <!-- Live Status Pill (balanced padding) -->
+    <g shape-rendering="crispEdges">
+      <path d="M 1018,18 H 1166 V 20 H 1168 V 38 H 1166 V 40 H 1018 V 38 H 1016 V 20 H 1018 Z" fill="#FFFFFF" stroke="#C5CDDF" stroke-width="2" />
+      <rect class="bnl-status-dot" x="1030" y="26" width="6" height="6" fill="#488249" />
+    </g>
+    <text x="1044" y="33" class="bnl-mono" font-size="11" font-weight="700" fill="#3B733C" letter-spacing="1.0">OPEN TO COLLAB</text>
+
+    <!-- LEFT COLUMN -->
+    <g>
+      <rect x="52" y="88" width="6" height="14" fill="#2E7DE9" shape-rendering="crispEdges" />
+      <text x="68" y="100" class="bnl-mono" font-size="13.5" fill="#2E7DE9" font-weight="700">$</text>
+      <text x="84" y="100" class="bnl-mono" font-size="13.5" fill="#5C6484">whoami --verbose</text>
+
+      <!-- Display Name with subtle light pixel shadow -->
+      <text x="55" y="164" class="bnl-mono" font-size="42" font-weight="800" fill="#D5DCEE" letter-spacing="1.8">RAFIF SYANDANA</text>
+      <text x="52" y="161" class="bnl-mono" font-size="42" font-weight="800" fill="url(#bnl-name-grad)" letter-spacing="1.8">RAFIF SYANDANA</text>
+
+      <!-- Pixel accent underline bar -->
+      <g shape-rendering="crispEdges">
+        <rect x="52"  y="176" width="68" height="4" fill="#2E7DE9" />
+        <rect x="126" y="176" width="32" height="4" fill="#7847BD" />
+        <rect x="164" y="176" width="10" height="4" fill="#BFC7DC" />
+        <rect x="180" y="176" width="4"  height="4" fill="#BFC7DC" />
+      </g>
+
+      <!-- Cycling Role Headlines -->
+      <g transform="translate(52, 212)">
+        <g fill="#7847BD" shape-rendering="crispEdges">
+          <rect x="0" y="-11" width="3" height="9" />
+          <rect x="3" y="-9"  width="3" height="5" />
+          <rect x="6" y="-7"  width="3" height="2" />
+        </g>
+        <text x="18" y="-2" class="bnl-mono bnl-role-1" font-size="15.5" font-weight="600" fill="#24293F">Web Developer &amp; Informatics Student</text>
+        <text x="18" y="-2" class="bnl-mono bnl-role-2" font-size="15.5" font-weight="600" fill="#24293F">Interactive 3D · Three.js &amp; WebGL</text>
+        <text x="18" y="-2" class="bnl-mono bnl-role-3" font-size="15.5" font-weight="600" fill="#24293F">Motion Craft · GSAP, React &amp; Python</text>
+      </g>
+
+      <text x="52" y="250" class="bnl-mono" font-size="13.5" fill="#525A78">Building interactive web apps, animations, and real-time</text>
+      <text x="52" y="272" class="bnl-mono" font-size="13.5" fill="#525A78">3D worlds on the web. Code, coffee, debug, repeat.</text>
+
+      <!-- Pixel Meta Chips -->
+      <g transform="translate(52, 304)">
+        <g>
+          <path d="M 4,0 H 176 V 4 H 180 V 28 H 176 V 32 H 4 V 28 H 0 V 4 H 4 Z" fill="#FFFFFF" stroke="#C5CDDF" stroke-width="2" shape-rendering="crispEdges" />
+          <g fill="#2E7DE9" shape-rendering="crispEdges" transform="translate(13, 9)">
+            <rect x="2" y="0" width="6" height="2" />
+            <rect x="0" y="2" width="10" height="4" />
+            <rect x="4" y="3" width="2" height="2" fill="#FFFFFF" />
+            <rect x="2" y="6" width="6" height="2" />
+            <rect x="4" y="8" width="2" height="4" />
+          </g>
+          <text x="31" y="20" class="bnl-mono" font-size="11.5" fill="#2D334D">South Jakarta, ID</text>
+        </g>
+
+        <g transform="translate(192, 0)">
+          <path d="M 4,0 H 174 V 4 H 178 V 28 H 174 V 32 H 4 V 28 H 0 V 4 H 4 Z" fill="#FFFFFF" stroke="#C5CDDF" stroke-width="2" shape-rendering="crispEdges" />
+          <g fill="#7847BD" shape-rendering="crispEdges" transform="translate(13, 10)">
+            <rect x="2" y="0" width="2" height="2" />
+            <rect x="0" y="2" width="2" height="4" />
+            <rect x="2" y="6" width="2" height="2" />
+            <rect x="8" y="0" width="2" height="2" />
+            <rect x="10" y="2" width="2" height="4" />
+            <rect x="8" y="6" width="2" height="2" />
+          </g>
+          <text x="33" y="20" class="bnl-mono" font-size="11.5" fill="#2D334D">Three.js · TS · JS</text>
+        </g>
+
+        <g transform="translate(382, 0)">
+          <path d="M 4,0 H 150 V 4 H 154 V 28 H 150 V 32 H 4 V 28 H 0 V 4 H 4 Z" fill="#FFFFFF" stroke="#C5CDDF" stroke-width="2" shape-rendering="crispEdges" />
+          <g fill="#9E7328" shape-rendering="crispEdges" transform="translate(13, 9)">
+            <rect x="4" y="0" width="2" height="10" />
+            <rect x="0" y="4" width="10" height="2" />
+            <rect x="2" y="2" width="6" height="6" opacity="0.35" />
+          </g>
+          <text x="31" y="20" class="bnl-mono" font-size="11.5" fill="#2D334D">syandana.my.id</text>
+        </g>
+      </g>
+
+      <line x1="52" y1="364" x2="588" y2="364" stroke="#CFD6E8" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+      <text x="52" y="388" class="bnl-mono" font-size="11" fill="#7D86A6" letter-spacing="0.8">INFORMATICS · WEB &amp; 3D</text>
+      <text x="234" y="388" class="bnl-mono" font-size="11" fill="#BFC7DC">/</text>
+      <text x="252" y="388" class="bnl-mono" font-size="11" fill="#7D86A6" letter-spacing="0.8">STILL LEARNING, STILL BUILDING</text>
+    </g>
+
+    <!-- RIGHT COLUMN: Light Pixel Code Editor -->
+    <g>
+      <!-- Hard pixel shadow -->
+      <path d="M 642,80 H 1152 V 84 H 1156 V 394 H 1152 V 398 H 642 V 394 H 638 V 84 H 642 Z" fill="#D5DCEE" shape-rendering="crispEdges" />
+
+      <!-- Editor frame -->
+      <path d="M 636,74 H 1146 V 78 H 1150 V 388 H 1146 V 392 H 636 V 388 H 632 V 78 H 636 Z" fill="#FFFFFF" stroke="#C5CDDF" stroke-width="2" shape-rendering="crispEdges" />
+
+      <!-- Tab bar -->
+      <rect x="634" y="76" width="514" height="32" fill="#EDF0F8" shape-rendering="crispEdges" />
+      <rect x="634" y="108" width="514" height="2" fill="#D1D8E8" shape-rendering="crispEdges" />
+
+      <rect x="646" y="80" width="136" height="30" fill="#FFFFFF" shape-rendering="crispEdges" />
+      <rect x="646" y="80" width="136" height="2"  fill="#2E7DE9" shape-rendering="crispEdges" />
+      <rect x="658" y="90" width="10"  height="10" fill="#2E7DE9" shape-rendering="crispEdges" />
+      <text x="676" y="99" class="bnl-mono" font-size="12" fill="#1F2335">profile.ts</text>
+
+      <text x="802" y="99" class="bnl-mono" font-size="12" fill="#7B84A3">stack.json</text>
+      <text x="1096" y="99" class="bnl-mono" font-size="11" fill="#8A92B0">UTF-8</text>
+
+      <rect x="670" y="110" width="2" height="252" fill="#E6EBF5" shape-rendering="crispEdges" />
+
+      <g class="bnl-mono" font-size="12" fill="#9AA2BF" text-anchor="end">
+        <text x="662" y="134">01</text>
+        <text x="662" y="156">02</text>
+        <text x="662" y="178">03</text>
+        <text x="662" y="200">04</text>
+        <text x="662" y="222">05</text>
+        <text x="662" y="244">06</text>
+        <text x="662" y="266">07</text>
+        <text x="662" y="288">08</text>
+        <text x="662" y="310">09</text>
+        <text x="662" y="332">10</text>
+      </g>
+
+      <g class="bnl-mono" font-size="13">
+        <g clip-path="url(#bnl-clip-1)">
+          <text x="684" y="134">
+            <tspan fill="#7847BD" font-weight="600">const</tspan><tspan fill="#1F2335"> rafif </tspan><tspan fill="#2E7DE9">=</tspan><tspan fill="#6B7394"> {</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-2)">
+          <text x="700" y="156">
+            <tspan fill="#2E7DE9">handle</tspan><tspan fill="#6B7394">: </tspan><tspan fill="#3B7A3C">"@Shaulaa"</tspan><tspan fill="#6B7394">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-3)">
+          <text x="700" y="178">
+            <tspan fill="#2E7DE9">role</tspan><tspan fill="#6B7394">:   </tspan><tspan fill="#3B7A3C">"Web &amp; 3D Developer"</tspan><tspan fill="#6B7394">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-4)">
+          <text x="700" y="200">
+            <tspan fill="#2E7DE9">stack</tspan><tspan fill="#6B7394">:  [</tspan><tspan fill="#966820">"JS"</tspan><tspan fill="#6B7394">, </tspan><tspan fill="#966820">"TS"</tspan><tspan fill="#6B7394">, </tspan><tspan fill="#966820">"Three.js"</tspan><tspan fill="#6B7394">, </tspan><tspan fill="#966820">"GSAP"</tspan><tspan fill="#6B7394">],</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-5)">
+          <text x="700" y="222">
+            <tspan fill="#2E7DE9">more</tspan><tspan fill="#6B7394">:   [</tspan><tspan fill="#3B7A3C">"React"</tspan><tspan fill="#6B7394">, </tspan><tspan fill="#3B7A3C">"Next.js"</tspan><tspan fill="#6B7394">, </tspan><tspan fill="#3B7A3C">"Python"</tspan><tspan fill="#6B7394">],</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-6)">
+          <text x="700" y="244">
+            <tspan fill="#2E7DE9">world</tspan><tspan fill="#6B7394">:  </tspan><tspan fill="#3B7A3C">"syandana.my.id"</tspan><tspan fill="#6B7394">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-7)">
+          <text x="700" y="266">
+            <tspan fill="#2E7DE9">motto</tspan><tspan fill="#6B7394">:  </tspan><tspan fill="#3B7A3C">"code, coffee, repeat"</tspan><tspan fill="#6B7394">,</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-8)">
+          <text x="684" y="288">
+            <tspan fill="#6B7394">};</tspan>
+          </text>
+        </g>
+        <g clip-path="url(#bnl-clip-9)">
+          <text x="684" y="332">
+            <tspan fill="#7847BD" font-weight="600">export default</tspan><tspan fill="#2E7DE9"> build</tspan><tspan fill="#6B7394">(</tspan><tspan fill="#1F2335">rafif</tspan><tspan fill="#6B7394">);</tspan>
+          </text>
+        </g>
+      </g>
+
+      <rect class="bnl-cursor" x="908" y="320" width="8" height="15" fill="#2E7DE9" shape-rendering="crispEdges" />
+
+      <!-- Editor status bar -->
+      <rect x="634" y="362" width="514" height="28" fill="#EDF0F8" shape-rendering="crispEdges" />
+      <rect x="634" y="362" width="514" height="2" fill="#D1D8E8" shape-rendering="crispEdges" />
+
+      <g fill="#7847BD" shape-rendering="crispEdges" transform="translate(648, 371)">
+        <rect x="0" y="0" width="4" height="4" />
+        <rect x="1" y="4" width="2" height="6" />
+        <rect x="6" y="4" width="4" height="4" />
+        <rect x="3" y="6" width="3" height="2" />
+      </g>
+      <text x="664" y="380" class="bnl-mono" font-size="11" fill="#7847BD">main</text>
+      <text x="708" y="380" class="bnl-mono" font-size="11" fill="#3B7A3C">✓ clean build</text>
+      <text x="1028" y="380" class="bnl-mono" font-size="11" fill="#6F7896">Ln 10, Col 29</text>
+
+      <!-- Tiny Animated Pixel Coffee Cup -->
+      <g transform="translate(1122, 367)" shape-rendering="crispEdges">
+        <rect class="bnl-steam-1" x="2" y="-4" width="2" height="4" fill="#7D86A6" />
+        <rect class="bnl-steam-2" x="6" y="-5" width="2" height="4" fill="#2E7DE9" />
+        <rect x="0"  y="2" width="10" height="10" fill="#2D334D" />
+        <rect x="2"  y="4" width="6"  height="4"  fill="#C99238" />
+        <rect x="10" y="4" width="3"  height="2"  fill="#2D334D" />
+        <rect x="12" y="6" width="2"  height="4"  fill="#2D334D" />
+        <rect x="10" y="10" width="3" height="2"  fill="#2D334D" />
+        <rect x="0"  y="12" width="10" height="2" fill="#8E96B8" />
+      </g>
+    </g>
+
+    <rect class="bnl-scanline" x="8" y="0" width="1184" height="26" fill="url(#bnl-scan-grad)" pointer-events="none" />
+  </g>
+
+  <!-- Crisp Pixel-Stepped Outer Border -->
+  <path d="M 16,8 H 1184 V 12 H 1188 V 16 H 1192 V 420 H 1188 V 424 H 1184 V 428 H 16 V 424 H 12 V 420 H 8 V 16 H 12 V 12 H 16 Z" fill="none" stroke="#C1CAE0" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="18" y="10" width="1164" height="2" fill="#FFFFFF" shape-rendering="crispEdges" />
+</svg>
