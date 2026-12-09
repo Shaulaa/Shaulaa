@@ -58,9 +58,9 @@
   <br>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/profile-muted-night-3d.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/profile-paper-pixel-3d.svg">
-    <img src="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/profile-muted-night-3d.svg" width="100%" alt="3D Isometric Contribution Skyline">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/profile-muted-night-3d.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/profile-paper-pixel-3d.svg?v=2">
+    <img src="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/profile-muted-night-3d.svg?v=2" width="100%" alt="Animated 3D Isometric Contribution Skyline">
   </picture>
 
   <br>
