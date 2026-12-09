@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="100%" role="img" aria-labelledby="spj-title spj-desc">
+  <title id="spj-title">Selected Projects Header</title>
+  <desc id="spj-desc">Pixel-styled section header for Rafif's selected interactive 3D and web projects.</desc>
+
+  <defs>
+    <clipPath id="spj-clip">
+      <path d="M 14,6 H 1186 V 10 H 1190 V 14 H 1192 V 38 H 1190 V 42 H 1186 V 46 H 14 V 42 H 10 V 38 H 8 V 14 H 10 V 10 H 14 Z" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .spj-mono {
+      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .spj-blink { animation: spjBlink 2.8s steps(2, end) infinite; }
+    @keyframes spjBlink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.3; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .spj-blink { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel drop shadow -->
+  <path d="M 18,10 H 1190 V 14 H 1194 V 18 H 1196 V 42 H 1194 V 46 H 1190 V 50 H 18 V 46 H 14 V 42 H 12 V 18 H 14 V 14 H 18 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#spj-clip)">
+    <rect x="8" y="6" width="1184" height="40" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="6" width="8" height="40" fill="#7DCFFF" shape-rendering="crispEdges" />
+
+    <!-- Pixel folder icon -->
+    <g fill="#7DCFFF" shape-rendering="crispEdges" transform="translate(30, 19)">
+      <rect x="0" y="0" width="6" height="2" />
+      <rect x="0" y="2" width="14" height="10" />
+      <rect x="2" y="4" width="10" height="6" fill="#1C2030" />
+    </g>
+
+    <text x="56" y="30" class="spj-mono" font-size="12.5" font-weight="700" fill="#E2E6F3" letter-spacing="1.0">PROJECTS.DIR // SELECTED WORK</text>
+
+    <!-- Right interactive hint -->
+    <rect class="spj-blink" x="854" y="23" width="6" height="6" fill="#9ECE6A" shape-rendering="crispEdges" />
+    <text x="1172" y="30" class="spj-mono" font-size="11" fill="#8A92B5" text-anchor="end" letter-spacing="0.6">06 FEATURED · CLICK CARD FOR LIVE DEMO ↗</text>
+  </g>
+
+  <path d="M 14,6 H 1186 V 10 H 1190 V 14 H 1192 V 38 H 1190 V 42 H 1186 V 46 H 14 V 42 H 10 V 38 H 8 V 14 H 10 V 10 H 14 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="16" y="8" width="1168" height="2" fill="#414A6E" opacity="0.65" shape-rendering="crispEdges" />
+</svg>

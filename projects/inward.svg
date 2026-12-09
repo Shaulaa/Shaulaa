@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 214" width="100%" role="img" aria-labelledby="pin-title pin-desc">
+  <title id="pin-title">Inward — 3D Scroll Journey</title>
+  <desc id="pin-desc">Pixel project card for Inward, a 3D scroll journey into the human body from skin through bloodstream down to DNA with procedural Three.js and GLSL shaders.</desc>
+
+  <defs>
+    <pattern id="pin-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#252A40" />
+    </pattern>
+    <clipPath id="pin-frame">
+      <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" />
+    </clipPath>
+    <clipPath id="pin-scene">
+      <rect x="26" y="56" width="100" height="100" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .pin-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .pin-live { animation: pinLive 2.6s steps(2, end) infinite; }
+    @keyframes pinLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .pin-dna-a { animation: pinWaveA 3.2s ease-in-out infinite; }
+    .pin-dna-b { animation: pinWaveB 3.2s ease-in-out infinite; }
+    .pin-dna-c { animation: pinWaveA 3.2s ease-in-out 0.8s infinite; }
+    .pin-dna-d { animation: pinWaveB 3.2s ease-in-out 0.8s infinite; }
+
+    @keyframes pinWaveA { 0%, 100% { transform: translateX(-6px); } 50% { transform: translateX(6px); } }
+    @keyframes pinWaveB { 0%, 100% { transform: translateX(6px); }  50% { transform: translateX(-6px); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pin-live, .pin-dna-a, .pin-dna-b, .pin-dna-c, .pin-dna-d { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel shadow -->
+  <path d="M 20,14 H 576 V 18 H 580 V 22 H 582 V 202 H 580 V 206 H 576 V 210 H 20 V 206 H 16 V 202 H 14 V 22 H 16 V 18 H 20 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#pin-frame)">
+    <rect x="8" y="8" width="568" height="196" fill="#161821" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="166" fill="url(#pin-grid)" />
+
+    <rect x="8" y="8" width="568" height="30" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="2" fill="#2B314A" shape-rendering="crispEdges" />
+    <rect x="24" y="20" width="6" height="6" fill="#BB9AF7" shape-rendering="crispEdges" />
+    <text x="38" y="27" class="pin-mono" font-size="10.5" font-weight="700" fill="#9AA2C2" letter-spacing="0.8">02 // 3D SCROLL</text>
+    <rect class="pin-live" x="472" y="20" width="6" height="6" fill="#9ECE6A" shape-rendering="crispEdges" />
+    <text x="558" y="27" class="pin-mono" font-size="10" font-weight="700" fill="#9ECE6A" text-anchor="end" letter-spacing="0.6">LIVE DEMO ↗</text>
+
+    <!-- Left 8-bit Animated Miniature: Pixel DNA Double Helix -->
+    <g>
+      <rect x="24" y="54" width="104" height="104" fill="#121522" stroke="#2F3754" stroke-width="2" shape-rendering="crispEdges" />
+      <g clip-path="url(#pin-scene)" shape-rendering="crispEdges">
+        <!-- Subtle microscopic grid rings -->
+        <rect x="34" y="64" width="84" height="84" fill="none" stroke="#1E243B" stroke-width="2" stroke-dasharray="4 4" />
+
+        <!-- Pixel DNA Helix Rows -->
+        <g transform="translate(76, 68)">
+          <!-- Rung 1 -->
+          <rect x="-14" y="2" width="28" height="2" fill="#3B4261" />
+          <rect class="pin-dna-a" x="-18" y="0" width="8" height="6" fill="#BB9AF7" />
+          <rect class="pin-dna-b" x="10"  y="0" width="8" height="6" fill="#7DCFFF" />
+          <!-- Rung 2 -->
+          <rect x="-10" y="16" width="20" height="2" fill="#3B4261" />
+          <rect class="pin-dna-c" x="-14" y="14" width="8" height="6" fill="#7DCFFF" />
+          <rect class="pin-dna-d" x="6"   y="14" width="8" height="6" fill="#E06C75" />
+          <!-- Rung 3 -->
+          <rect x="-14" y="30" width="28" height="2" fill="#3B4261" />
+          <rect class="pin-dna-b" x="-18" y="28" width="8" height="6" fill="#BB9AF7" />
+          <rect class="pin-dna-a" x="10"  y="28" width="8" height="6" fill="#7DCFFF" />
+          <!-- Rung 4 -->
+          <rect x="-10" y="44" width="20" height="2" fill="#3B4261" />
+          <rect class="pin-dna-d" x="-14" y="42" width="8" height="6" fill="#E06C75" />
+          <rect class="pin-dna-c" x="6"   y="42" width="8" height="6" fill="#9ECE6A" />
+          <!-- Rung 5 -->
+          <rect x="-14" y="58" width="28" height="2" fill="#3B4261" />
+          <rect class="pin-dna-a" x="-18" y="56" width="8" height="6" fill="#BB9AF7" />
+          <rect class="pin-dna-b" x="10"  y="56" width="8" height="6" fill="#7DCFFF" />
+          <!-- Rung 6 -->
+          <rect x="-10" y="72" width="20" height="2" fill="#3B4261" />
+          <rect class="pin-dna-c" x="-14" y="70" width="8" height="6" fill="#7DCFFF" />
+          <rect class="pin-dna-d" x="6"   y="70" width="8" height="6" fill="#BB9AF7" />
+        </g>
+      </g>
+    </g>
+
+    <text x="148" y="75" class="pin-mono" font-size="18" font-weight="800" fill="#E2E6F3" letter-spacing="0.8">INWARD</text>
+    <rect x="148" y="83" width="44" height="3" fill="#BB9AF7" shape-rendering="crispEdges" />
+
+    <text x="148" y="104" class="pin-mono" font-size="11.8" fill="#9AA2C2">Seamless 3D scroll journey into the human body,</text>
+    <text x="148" y="122" class="pin-mono" font-size="11.8" fill="#9AA2C2">from skin through cells down to procedural DNA.</text>
+
+    <g transform="translate(148, 136)" shape-rendering="crispEdges">
+      <rect x="0"   y="0" width="82" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="41"  y="15" class="pin-mono" font-size="10.5" fill="#E0AF68" text-anchor="middle">JavaScript</text>
+
+      <rect x="90"  y="0" width="70" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="125" y="15" class="pin-mono" font-size="10.5" fill="#BB9AF7" text-anchor="middle">Three.js</text>
+
+      <rect x="168" y="0" width="48" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="192" y="15" class="pin-mono" font-size="10.5" fill="#7DCFFF" text-anchor="middle">GLSL</text>
+
+      <rect x="224" y="0" width="54" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="251" y="15" class="pin-mono" font-size="10.5" fill="#9ECE6A" text-anchor="middle">Lenis</text>
+    </g>
+
+    <line x1="24" y1="173" x2="558" y2="173" stroke="#262C44" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+    <text x="24"  y="192" class="pin-mono" font-size="10.5" fill="#687194">github.com/Shaulaa/inward</text>
+    <text x="558" y="192" class="pin-mono" font-size="10.5" font-weight="700" fill="#BB9AF7" text-anchor="end">OPEN LIVE DEMO ▸</text>
+  </g>
+
+  <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="16" y="10" width="552" height="2" fill="#414A6E" opacity="0.65" shape-rendering="crispEdges" />
+</svg>

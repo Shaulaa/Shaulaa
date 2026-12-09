@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 214" width="100%" role="img" aria-labelledby="pcn-title pcn-desc">
+  <title id="pcn-title">Cinevra — Movie and TV Discovery App</title>
+  <desc id="pcn-desc">Pixel project card for Cinevra, a cinematic movie and TV discovery website powered by TMDB API with trailers and watchlist.</desc>
+
+  <defs>
+    <pattern id="pcn-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#252A40" />
+    </pattern>
+    <clipPath id="pcn-frame">
+      <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" />
+    </clipPath>
+    <clipPath id="pcn-scene">
+      <rect x="26" y="56" width="100" height="100" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .pcn-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .pcn-live { animation: pcnLive 2.6s steps(2, end) infinite; }
+    @keyframes pcnLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .pcn-strip { animation: pcnRoll 4.8s steps(6, end) infinite; }
+    @keyframes pcnRoll { 0% { transform: translateX(0px); } 100% { transform: translateX(-24px); } }
+
+    .pcn-play { animation: pcnPlay 2.4s steps(2, end) infinite; }
+    @keyframes pcnPlay { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pcn-live, .pcn-strip, .pcn-play { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel shadow -->
+  <path d="M 20,14 H 576 V 18 H 580 V 22 H 582 V 202 H 580 V 206 H 576 V 210 H 20 V 206 H 16 V 202 H 14 V 22 H 16 V 18 H 20 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#pcn-frame)">
+    <rect x="8" y="8" width="568" height="196" fill="#161821" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="166" fill="url(#pcn-grid)" />
+
+    <rect x="8" y="8" width="568" height="30" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="2" fill="#2B314A" shape-rendering="crispEdges" />
+    <rect x="24" y="20" width="6" height="6" fill="#E06C75" shape-rendering="crispEdges" />
+    <text x="38" y="27" class="pcn-mono" font-size="10.5" font-weight="700" fill="#9AA2C2" letter-spacing="0.8">05 // CINEMA WEB APP</text>
+    <rect class="pcn-live" x="472" y="20" width="6" height="6" fill="#9ECE6A" shape-rendering="crispEdges" />
+    <text x="558" y="27" class="pcn-mono" font-size="10" font-weight="700" fill="#9ECE6A" text-anchor="end" letter-spacing="0.6">LIVE DEMO ↗</text>
+
+    <!-- Left 8-bit Animated Miniature: Pixel Cinema Screen & Scrolling Film Strip -->
+    <g>
+      <rect x="24" y="54" width="104" height="104" fill="#121522" stroke="#2F3754" stroke-width="2" shape-rendering="crispEdges" />
+      <g clip-path="url(#pcn-scene)" shape-rendering="crispEdges">
+        <!-- Top & bottom scrolling pixel film perforations -->
+        <g class="pcn-strip">
+          <rect x="20" y="60"  width="140" height="10" fill="#1F2438" />
+          <rect x="20" y="142" width="140" height="10" fill="#1F2438" />
+          <g fill="#121522">
+            <rect x="26"  y="63" width="6" height="4" /><rect x="38"  y="63" width="6" height="4" />
+            <rect x="50"  y="63" width="6" height="4" /><rect x="62"  y="63" width="6" height="4" />
+            <rect x="74"  y="63" width="6" height="4" /><rect x="86"  y="63" width="6" height="4" />
+            <rect x="98"  y="63" width="6" height="4" /><rect x="110" y="63" width="6" height="4" />
+            <rect x="122" y="63" width="6" height="4" /><rect x="134" y="63" width="6" height="4" />
+
+            <rect x="26"  y="145" width="6" height="4" /><rect x="38"  y="145" width="6" height="4" />
+            <rect x="50"  y="145" width="6" height="4" /><rect x="62"  y="145" width="6" height="4" />
+            <rect x="74"  y="145" width="6" height="4" /><rect x="86"  y="145" width="6" height="4" />
+            <rect x="98"  y="145" width="6" height="4" /><rect x="110" y="145" width="6" height="4" />
+            <rect x="122" y="145" width="6" height="4" /><rect x="134" y="145" width="6" height="4" />
+          </g>
+        </g>
+
+        <!-- Center Cinema Viewport -->
+        <rect x="36" y="78" width="80" height="56" fill="#1A1F33" stroke="#363F60" stroke-width="2" />
+        <!-- Pixel Play Icon -->
+        <g class="pcn-play" transform="translate(68, 94)" fill="#E06C75">
+          <rect x="0"  y="0"  width="4" height="24" />
+          <rect x="4"  y="2"  width="4" height="20" />
+          <rect x="8"  y="5"  width="4" height="14" />
+          <rect x="12" y="8"  width="4" height="8" />
+          <rect x="16" y="10" width="4" height="4" />
+        </g>
+      </g>
+    </g>
+
+    <text x="148" y="75" class="pcn-mono" font-size="18" font-weight="800" fill="#E2E6F3" letter-spacing="0.8">CINEVRA</text>
+    <rect x="148" y="83" width="44" height="3" fill="#E06C75" shape-rendering="crispEdges" />
+
+    <text x="148" y="104" class="pcn-mono" font-size="11.8" fill="#9AA2C2">Cinematic movie &amp; TV discovery web app powered</text>
+    <text x="148" y="122" class="pcn-mono" font-size="11.8" fill="#9AA2C2">by TMDB API with trailers, filters &amp; watchlist.</text>
+
+    <g transform="translate(148, 136)" shape-rendering="crispEdges">
+      <rect x="0"   y="0" width="48" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="24"  y="15" class="pcn-mono" font-size="10.5" fill="#E06C75" text-anchor="middle">HTML</text>
+
+      <rect x="56"  y="0" width="44" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="78"  y="15" class="pcn-mono" font-size="10.5" fill="#7DCFFF" text-anchor="middle">CSS</text>
+
+      <rect x="108" y="0" width="82" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="149" y="15" class="pcn-mono" font-size="10.5" fill="#E0AF68" text-anchor="middle">JavaScript</text>
+
+      <rect x="198" y="0" width="74" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="235" y="15" class="pcn-mono" font-size="10.5" fill="#BB9AF7" text-anchor="middle">TMDB API</text>
+    </g>
+
+    <line x1="24" y1="173" x2="558" y2="173" stroke="#262C44" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+    <text x="24"  y="192" class="pcn-mono" font-size="10.5" fill="#687194">github.com/Shaulaa/cinevra-</text>
+    <text x="558" y="192" class="pcn-mono" font-size="10.5" font-weight="700" fill="#E06C75" text-anchor="end">OPEN LIVE DEMO ▸</text>
+  </g>
+
+  <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="16" y="10" width="552" height="2" fill="#414A6E" opacity="0.65" shape-rendering="crispEdges" />
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="100%" role="img" aria-labelledby="sct-title sct-desc">
+  <title id="sct-title">3D Contribution Skyline and Pixel Snake Header</title>
+  <desc id="sct-desc">Pixel-styled section header for Rafif's animated 3D isometric contribution skyline and arcade contribution snake.</desc>
+
+  <defs>
+    <clipPath id="sct-clip">
+      <path d="M 14,6 H 1186 V 10 H 1190 V 14 H 1192 V 38 H 1190 V 42 H 1186 V 46 H 14 V 42 H 10 V 38 H 8 V 14 H 10 V 10 H 14 Z" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .sct-mono {
+      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .sct-pulse { animation: sctPulse 2.6s steps(2, end) infinite; }
+    @keyframes sctPulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sct-pulse { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel drop shadow -->
+  <path d="M 18,10 H 1190 V 14 H 1194 V 18 H 1196 V 42 H 1194 V 46 H 1190 V 50 H 18 V 46 H 14 V 42 H 12 V 18 H 14 V 14 H 18 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#sct-clip)">
+    <rect x="8" y="6" width="1184" height="40" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="6" width="8" height="40" fill="#BB9AF7" shape-rendering="crispEdges" />
+
+    <!-- Pixel isometric bar-chart icon -->
+    <g shape-rendering="crispEdges" transform="translate(30, 18)">
+      <rect x="0"  y="8" width="4" height="6"  fill="#7DCFFF" />
+      <rect x="5"  y="4" width="4" height="10" fill="#BB9AF7" />
+      <rect x="10" y="0" width="4" height="14" fill="#9ECE6A" />
+    </g>
+
+    <text x="56" y="30" class="sct-mono" font-size="12.5" font-weight="700" fill="#E2E6F3" letter-spacing="1.0">CONTRIBUTION.3D // ISOMETRIC SKYLINE &amp; PIXEL SNAKE</text>
+
+    <rect class="sct-pulse" x="932" y="23" width="6" height="6" fill="#7DCFFF" shape-rendering="crispEdges" />
+    <text x="1172" y="30" class="sct-mono" font-size="11" fill="#8A92B5" text-anchor="end" letter-spacing="0.6">DAILY SYNC · 3D VOXEL + ARCADE</text>
+  </g>
+
+  <path d="M 14,6 H 1186 V 10 H 1190 V 14 H 1192 V 38 H 1190 V 42 H 1186 V 46 H 14 V 42 H 10 V 38 H 8 V 14 H 10 V 10 H 14 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="16" y="8" width="1168" height="2" fill="#414A6E" opacity="0.65" shape-rendering="crispEdges" />
+</svg>

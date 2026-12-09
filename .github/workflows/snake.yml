@@ -1,4 +1,4 @@
-name: Generate Pixel Contribution Snake
+name: Generate Pixel Contribution Snake & 3D Skyline
 
 on:
   schedule:
@@ -14,9 +14,14 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+
       - name: Generate Muted Night Pixel snake SVGs
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
@@ -27,7 +32,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Push generated snake SVGs to output branch
+      - name: Generate Muted Night Pixel 3D Isometric Skyline SVGs
+        uses: yoshi389111/github-profile-3d-contrib@f4cf497614310d7b45ab3e000a523e47c524b14f
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/contrib-theme.json
+
+      - name: Bundle 3D Skyline SVGs into dist
+        run: |
+          mkdir -p dist
+          cp profile-3d-contrib/*.svg dist/
+          ls -la dist/
+
+      - name: Push generated contribution SVGs to output branch
         uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd
         with:
           target_branch: output

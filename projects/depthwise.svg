@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 214" width="100%" role="img" aria-labelledby="pdw-title pdw-desc">
+  <title id="pdw-title">Depthwise — Interactive 3D World</title>
+  <desc id="pdw-desc">Pixel project card for Depthwise, a procedural Three.js world of five floating islands, airship navigation, and four mini-games.</desc>
+
+  <defs>
+    <pattern id="pdw-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#252A40" />
+    </pattern>
+    <clipPath id="pdw-frame">
+      <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" />
+    </clipPath>
+    <clipPath id="pdw-scene">
+      <rect x="26" y="56" width="100" height="100" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .pdw-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .pdw-live { animation: pdwLive 2.6s steps(2, end) infinite; }
+    @keyframes pdwLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .pdw-island { animation: pdwBob 3.8s ease-in-out infinite; }
+    @keyframes pdwBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+
+    .pdw-airship { animation: pdwFly 6.5s ease-in-out infinite; }
+    @keyframes pdwFly { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(16px, -3px); } }
+
+    .pdw-beacon { animation: pdwBeacon 2.2s steps(2, end) infinite; }
+    @keyframes pdwBeacon { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pdw-live, .pdw-island, .pdw-airship, .pdw-beacon { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- Hard pixel shadow -->
+  <path d="M 20,14 H 576 V 18 H 580 V 22 H 582 V 202 H 580 V 206 H 576 V 210 H 20 V 206 H 16 V 202 H 14 V 22 H 16 V 18 H 20 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#pdw-frame)">
+    <rect x="8" y="8" width="568" height="196" fill="#161821" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="166" fill="url(#pdw-grid)" />
+
+    <!-- Card Header -->
+    <rect x="8" y="8" width="568" height="30" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="2" fill="#2B314A" shape-rendering="crispEdges" />
+    <rect x="24" y="20" width="6" height="6" fill="#7DCFFF" shape-rendering="crispEdges" />
+    <text x="38" y="27" class="pdw-mono" font-size="10.5" font-weight="700" fill="#9AA2C2" letter-spacing="0.8">01 // 3D WORLD</text>
+    <rect class="pdw-live" x="472" y="20" width="6" height="6" fill="#9ECE6A" shape-rendering="crispEdges" />
+    <text x="558" y="27" class="pdw-mono" font-size="10" font-weight="700" fill="#9ECE6A" text-anchor="end" letter-spacing="0.6">LIVE DEMO ↗</text>
+
+    <!-- Left 8-bit Animated Miniature: Floating Island & Airship -->
+    <g>
+      <rect x="24" y="54" width="104" height="104" fill="#121522" stroke="#2F3754" stroke-width="2" shape-rendering="crispEdges" />
+      <g clip-path="url(#pdw-scene)" shape-rendering="crispEdges">
+        <!-- Night sky stars -->
+        <rect x="34" y="64" width="2" height="2" fill="#7DCFFF" opacity="0.7" />
+        <rect x="112" y="68" width="2" height="2" fill="#BB9AF7" opacity="0.75" />
+        <rect x="88" y="62" width="2" height="2" fill="#E2E6F3" opacity="0.5" />
+
+        <!-- Drifting striped pixel airship (outer position wrapper prevents CSS transform override) -->
+        <g transform="translate(36, 70)">
+          <g class="pdw-airship">
+            <rect x="4"  y="0" width="18" height="4" fill="#E2E6F3" />
+            <rect x="2"  y="4" width="22" height="4" fill="#7DCFFF" />
+            <rect x="4"  y="8" width="18" height="4" fill="#E2E6F3" />
+            <rect x="0"  y="4" width="4"  height="4" fill="#E06C75" />
+            <rect x="9"  y="12" width="8" height="3" fill="#8C6242" />
+          </g>
+        </g>
+
+        <!-- Bobbing floating sky island + lighthouse -->
+        <g transform="translate(46, 102)">
+          <g class="pdw-island">
+            <!-- Lighthouse -->
+            <rect x="36" y="-16" width="8" height="16" fill="#E2E6F3" />
+            <rect x="36" y="-10" width="8" height="4"  fill="#E06C75" />
+            <rect x="34" y="-20" width="12" height="4" fill="#565E7D" />
+            <rect class="pdw-beacon" x="38" y="-18" width="4" height="4" fill="#E0AF68" />
+            <!-- Island grass top -->
+            <rect x="6"  y="0"  width="48" height="6" fill="#9ECE6A" />
+            <rect x="2"  y="6"  width="56" height="4" fill="#6F9E54" />
+            <!-- Stone cliff underside -->
+            <rect x="8"  y="10" width="44" height="6" fill="#4B5374" />
+            <rect x="14" y="16" width="32" height="6" fill="#3B4261" />
+            <rect x="22" y="22" width="16" height="6" fill="#2D334D" />
+            <rect x="26" y="28" width="8"  height="4" fill="#23283D" />
+          </g>
+        </g>
+
+        <!-- Sea of clouds at bottom -->
+        <g fill="#262D47" opacity="0.85">
+          <rect x="26" y="142" width="36" height="14" />
+          <rect x="52" y="138" width="42" height="18" />
+          <rect x="86" y="144" width="40" height="12" />
+        </g>
+        <g fill="#343D60" opacity="0.6">
+          <rect x="30" y="142" width="24" height="3" />
+          <rect x="58" y="138" width="30" height="3" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Right Content -->
+    <text x="148" y="75" class="pdw-mono" font-size="18" font-weight="800" fill="#E2E6F3" letter-spacing="0.8">DEPTHWISE</text>
+    <rect x="148" y="83" width="44" height="3" fill="#7DCFFF" shape-rendering="crispEdges" />
+
+    <text x="148" y="104" class="pdw-mono" font-size="11.8" fill="#9AA2C2">Five floating islands above the clouds — steer</text>
+    <text x="148" y="122" class="pdw-mono" font-size="11.8" fill="#9AA2C2">an airship with 100% code-generated 3D &amp; audio.</text>
+
+    <!-- Tech Pills -->
+    <g transform="translate(148, 136)" shape-rendering="crispEdges">
+      <rect x="0"   y="0" width="82" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="41"  y="15" class="pdw-mono" font-size="10.5" fill="#7DCFFF" text-anchor="middle">TypeScript</text>
+
+      <rect x="90"  y="0" width="70" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="125" y="15" class="pdw-mono" font-size="10.5" fill="#BB9AF7" text-anchor="middle">Three.js</text>
+
+      <rect x="168" y="0" width="48" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="192" y="15" class="pdw-mono" font-size="10.5" fill="#9ECE6A" text-anchor="middle">GSAP</text>
+
+      <rect x="224" y="0" width="76" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="262" y="15" class="pdw-mono" font-size="10.5" fill="#E0AF68" text-anchor="middle">Web Audio</text>
+    </g>
+
+    <!-- Bottom Footer -->
+    <line x1="24" y1="173" x2="558" y2="173" stroke="#262C44" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+    <text x="24"  y="192" class="pdw-mono" font-size="10.5" fill="#687194">github.com/Shaulaa/depthwise</text>
+    <text x="558" y="192" class="pdw-mono" font-size="10.5" font-weight="700" fill="#7DCFFF" text-anchor="end">OPEN LIVE DEMO ▸</text>
+  </g>
+
+  <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="16" y="10" width="552" height="2" fill="#414A6E" opacity="0.65" shape-rendering="crispEdges" />
+</svg>

@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 214" width="100%" role="img" aria-labelledby="psh-title psh-desc">
+  <title id="psh-title">Shoal — Interactive 3D Aquarium</title>
+  <desc id="psh-desc">Pixel project card for Shoal, an interactive 3D browser aquarium featuring procedural fish, boids flocking simulation, and custom shaders.</desc>
+
+  <defs>
+    <pattern id="psh-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#252A40" />
+    </pattern>
+    <clipPath id="psh-frame">
+      <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" />
+    </clipPath>
+    <clipPath id="psh-scene">
+      <rect x="26" y="56" width="100" height="100" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .psh-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .psh-live { animation: pshLive 2.6s steps(2, end) infinite; }
+    @keyframes pshLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .psh-fish-1 { animation: pshSwim1 7.2s linear -2.2s infinite; }
+    .psh-fish-2 { animation: pshSwim2 9.0s linear -3.4s infinite; }
+    .psh-fish-3 { animation: pshSwim1 8.4s linear -5.0s infinite; }
+    @keyframes pshSwim1 {
+      0%   { transform: translateX(-24px) translateY(0px); }
+      50%  { transform: translateX(46px)  translateY(-3px); }
+      100% { transform: translateX(116px) translateY(0px); }
+    }
+    @keyframes pshSwim2 {
+      0%   { transform: translateX(116px) translateY(0px); }
+      50%  { transform: translateX(46px)  translateY(3px); }
+      100% { transform: translateX(-24px) translateY(0px); }
+    }
+
+    .psh-bub-1 { animation: pshBubble 3.6s steps(6, end) infinite; }
+    .psh-bub-2 { animation: pshBubble 3.6s steps(6, end) 1.8s infinite; }
+    @keyframes pshBubble {
+      0%   { transform: translateY(0px); opacity: 0; }
+      20%  { opacity: 0.75; }
+      100% { transform: translateY(-48px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .psh-live, .psh-fish-1, .psh-fish-2, .psh-fish-3, .psh-bub-1, .psh-bub-2 { animation: none !important; }
+      .psh-fish-1 { transform: translateX(34px); }
+      .psh-fish-2 { transform: translateX(52px); }
+      .psh-fish-3 { transform: translateX(16px); }
+    }
+  ]]></style>
+
+  <!-- Hard pixel shadow -->
+  <path d="M 20,14 H 576 V 18 H 580 V 22 H 582 V 202 H 580 V 206 H 576 V 210 H 20 V 206 H 16 V 202 H 14 V 22 H 16 V 18 H 20 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#psh-frame)">
+    <rect x="8" y="8" width="568" height="196" fill="#161821" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="166" fill="url(#psh-grid)" />
+
+    <rect x="8" y="8" width="568" height="30" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="38" width="568" height="2" fill="#2B314A" shape-rendering="crispEdges" />
+    <rect x="24" y="20" width="6" height="6" fill="#7DCFFF" shape-rendering="crispEdges" />
+    <text x="38" y="27" class="psh-mono" font-size="10.5" font-weight="700" fill="#9AA2C2" letter-spacing="0.8">04 // 3D AQUARIUM</text>
+    <rect class="psh-live" x="472" y="20" width="6" height="6" fill="#9ECE6A" shape-rendering="crispEdges" />
+    <text x="558" y="27" class="psh-mono" font-size="10" font-weight="700" fill="#9ECE6A" text-anchor="end" letter-spacing="0.6">LIVE DEMO ↗</text>
+
+    <!-- Left 8-bit Animated Miniature: Pixel Reef & Boids Fish -->
+    <g>
+      <rect x="24" y="54" width="104" height="104" fill="#111827" stroke="#2F3754" stroke-width="2" shape-rendering="crispEdges" />
+      <g clip-path="url(#psh-scene)" shape-rendering="crispEdges">
+        <!-- Subtle water depth bands -->
+        <rect x="26" y="56"  width="100" height="26" fill="#162238" />
+        <rect x="26" y="138" width="100" height="18" fill="#1B2236" />
+        <!-- Pixel coral & seagrass -->
+        <rect x="34"  y="124" width="4" height="16" fill="#529153" />
+        <rect x="42"  y="128" width="4" height="12" fill="#9ECE6A" />
+        <rect x="104" y="124" width="4" height="16" fill="#BB9AF7" opacity="0.7" />
+        <rect x="110" y="128" width="4" height="12" fill="#E06C75" opacity="0.75" />
+
+        <!-- Rising bubbles -->
+        <rect class="psh-bub-1" x="42"  y="122" width="3" height="3" fill="#7DCFFF" />
+        <rect class="psh-bub-2" x="106" y="120" width="3" height="3" fill="#E2E6F3" />
+
+        <!-- Fish 1 (swimming right, cyan) -->
+        <g transform="translate(26, 74)">
+          <g class="psh-fish-1">
+            <rect x="0"  y="2" width="4"  height="6" fill="#50A8D8" />
+            <rect x="4"  y="0" width="12" height="10" fill="#7DCFFF" />
+            <rect x="16" y="2" width="4"  height="6" fill="#7DCFFF" />
+            <rect x="14" y="3" width="2"  height="2" fill="#111827" />
+          </g>
+        </g>
+
+        <!-- Fish 2 (swimming left, warm amber) -->
+        <g transform="translate(26, 96)">
+          <g class="psh-fish-2">
+            <rect x="16" y="2" width="4"  height="6" fill="#C9964B" />
+            <rect x="4"  y="0" width="12" height="10" fill="#E0AF68" />
+            <rect x="0"  y="2" width="4"  height="6" fill="#E0AF68" />
+            <rect x="4"  y="3" width="2"  height="2" fill="#111827" />
+          </g>
+        </g>
+
+        <!-- Fish 3 (swimming right, lavender) -->
+        <g transform="translate(26, 114)">
+          <g class="psh-fish-3">
+            <rect x="0"  y="2" width="3" height="4" fill="#9677D6" />
+            <rect x="3"  y="0" width="9" height="8" fill="#BB9AF7" />
+            <rect x="12" y="2" width="3" height="4" fill="#BB9AF7" />
+            <rect x="10" y="2" width="2" height="2" fill="#111827" />
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <text x="148" y="75" class="psh-mono" font-size="18" font-weight="800" fill="#E2E6F3" letter-spacing="0.8">SHOAL</text>
+    <rect x="148" y="83" width="44" height="3" fill="#7DCFFF" shape-rendering="crispEdges" />
+
+    <text x="148" y="104" class="psh-mono" font-size="11.8" fill="#9AA2C2">Interactive 3D aquarium in the browser with</text>
+    <text x="148" y="122" class="psh-mono" font-size="11.8" fill="#9AA2C2">procedural fish, boids flocking &amp; shaders.</text>
+
+    <g transform="translate(148, 136)" shape-rendering="crispEdges">
+      <rect x="0"   y="0" width="82" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="41"  y="15" class="psh-mono" font-size="10.5" fill="#E0AF68" text-anchor="middle">JavaScript</text>
+
+      <rect x="90"  y="0" width="70" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="125" y="15" class="psh-mono" font-size="10.5" fill="#BB9AF7" text-anchor="middle">Three.js</text>
+
+      <rect x="168" y="0" width="54" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="195" y="15" class="psh-mono" font-size="10.5" fill="#7DCFFF" text-anchor="middle">Boids</text>
+
+      <rect x="230" y="0" width="66" height="22" fill="#1C2030" stroke="#2F3754" stroke-width="1.5" />
+      <text x="263" y="15" class="psh-mono" font-size="10.5" fill="#9ECE6A" text-anchor="middle">Shaders</text>
+    </g>
+
+    <line x1="24" y1="173" x2="558" y2="173" stroke="#262C44" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+    <text x="24"  y="192" class="psh-mono" font-size="10.5" fill="#687194">github.com/Shaulaa/shoal</text>
+    <text x="558" y="192" class="psh-mono" font-size="10.5" font-weight="700" fill="#7DCFFF" text-anchor="end">OPEN LIVE DEMO ▸</text>
+  </g>
+
+  <path d="M 14,8 H 570 V 12 H 574 V 16 H 576 V 196 H 574 V 200 H 570 V 204 H 14 V 200 H 10 V 196 H 8 V 16 H 10 V 12 H 14 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="16" y="10" width="552" height="2" fill="#414A6E" opacity="0.65" shape-rendering="crispEdges" />
+</svg>

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="100%" role="img" aria-labelledby="abt-title abt-desc">
+  <title id="abt-title">About Rafif Shula Syandana — Muted Night Pixel Character Sheet</title>
+  <desc id="abt-desc">Custom pixel-art About section showcasing Rafif's bio, five-step build workflow, and current technical exploration quests.</desc>
+
+  <defs>
+    <pattern id="abt-dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#262B42" />
+    </pattern>
+
+    <clipPath id="abt-frame-clip">
+      <path d="M 16,8 H 1184 V 12 H 1188 V 16 H 1192 V 244 H 1188 V 248 H 1184 V 252 H 16 V 248 H 12 V 244 H 8 V 16 H 12 V 12 H 16 Z" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .abt-mono {
+      font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+
+    .abt-dot-pulse {
+      animation: abtPulse 2.6s steps(2, end) infinite;
+    }
+    @keyframes abtPulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+
+    /* Calm stepped workflow highlight across Problem -> Research -> Design -> Build -> Ship */
+    .abt-step-1 { animation: abtStep1 7.5s steps(1, end) infinite; }
+    .abt-step-2 { animation: abtStep2 7.5s steps(1, end) infinite; }
+    .abt-step-3 { animation: abtStep3 7.5s steps(1, end) infinite; }
+    .abt-step-4 { animation: abtStep4 7.5s steps(1, end) infinite; }
+    .abt-step-5 { animation: abtStep5 7.5s steps(1, end) infinite; }
+
+    @keyframes abtStep1 { 0%, 19% { stroke: #7DCFFF; fill: #202942; } 20%, 100% { stroke: #2D334D; fill: #161926; } }
+    @keyframes abtStep2 { 0%, 19% { stroke: #2D334D; fill: #161926; } 20%, 39% { stroke: #7DCFFF; fill: #202942; } 40%, 100% { stroke: #2D334D; fill: #161926; } }
+    @keyframes abtStep3 { 0%, 39% { stroke: #2D334D; fill: #161926; } 40%, 59% { stroke: #BB9AF7; fill: #26213F; } 60%, 100% { stroke: #2D334D; fill: #161926; } }
+    @keyframes abtStep4 { 0%, 59% { stroke: #2D334D; fill: #161926; } 60%, 79% { stroke: #E0AF68; fill: #2D2722; } 80%, 100% { stroke: #2D334D; fill: #161926; } }
+    @keyframes abtStep5 { 0%, 79% { stroke: #2D334D; fill: #161926; } 80%, 100% { stroke: #9ECE6A; fill: #1D2B24; } }
+
+    .abt-quest-1 { animation: abtQuestPulse 3.2s steps(2, end) infinite; }
+    .abt-quest-2 { animation: abtQuestPulse 3.2s steps(2, end) 1.0s infinite; }
+    .abt-quest-3 { animation: abtQuestPulse 3.2s steps(2, end) 2.0s infinite; }
+    @keyframes abtQuestPulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.4; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .abt-dot-pulse, .abt-step-1, .abt-step-2, .abt-step-3, .abt-step-4, .abt-step-5,
+      .abt-quest-1, .abt-quest-2, .abt-quest-3 {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- Hard pixel drop shadow -->
+  <path d="M 22,14 H 1190 V 18 H 1194 V 22 H 1198 V 250 H 1194 V 254 H 1190 V 258 H 22 V 254 H 18 V 250 H 14 V 22 H 18 V 18 H 22 Z" fill="#0B0D14" shape-rendering="crispEdges" />
+
+  <g clip-path="url(#abt-frame-clip)">
+    <rect x="8" y="8" width="1184" height="244" fill="#161821" shape-rendering="crispEdges" />
+    <rect x="8" y="44" width="1184" height="208" fill="url(#abt-dot-grid)" />
+
+    <!-- Top Header Strip -->
+    <rect x="8" y="8" width="1184" height="36" fill="#1C2030" shape-rendering="crispEdges" />
+    <rect x="8" y="44" width="1184" height="2" fill="#2C324B" shape-rendering="crispEdges" />
+
+    <rect class="abt-dot-pulse" x="28" y="22" width="8" height="8" fill="#9ECE6A" shape-rendering="crispEdges" />
+    <text x="46" y="30" class="abt-mono" font-size="11.5" font-weight="600" fill="#9AA2C2" letter-spacing="0.8">ABOUT.LOG // CHARACTER SHEET</text>
+    <text x="1172" y="30" class="abt-mono" font-size="10.5" fill="#636C90" text-anchor="end" letter-spacing="0.6">INFORMATICS · SOUTH JAKARTA, ID</text>
+
+    <!-- LEFT PANEL: Bio Dialogue & Build Workflow -->
+    <g transform="translate(28, 60)">
+      <path d="M 4,0 H 656 V 4 H 660 V 172 H 656 V 176 H 4 V 172 H 0 V 4 H 4 Z" fill="#1A1E2D" stroke="#2D334D" stroke-width="2" shape-rendering="crispEdges" />
+      <rect x="2" y="8" width="4" height="160" fill="#7DCFFF" shape-rendering="crispEdges" />
+
+      <!-- Dialogue headline -->
+      <g fill="#7DCFFF" shape-rendering="crispEdges" transform="translate(20, 22)">
+        <rect x="0" y="0" width="3" height="9" />
+        <rect x="3" y="2" width="3" height="5" />
+        <rect x="6" y="4" width="3" height="2" />
+      </g>
+      <text x="38" y="31" class="abt-mono" font-size="14" font-weight="700" fill="#E2E6F3" letter-spacing="0.5">HELLO, I&apos;M RAFIF SHULA SYANDANA</text>
+
+      <!-- Bio body -->
+      <text x="20" y="61"  class="abt-mono" font-size="12.5" fill="#9AA2C2">Informatics student crafting interactive web apps, motion</text>
+      <text x="20" y="82"  class="abt-mono" font-size="12.5" fill="#9AA2C2">interfaces, and procedural 3D worlds in Three.js &amp; WebGL.</text>
+      <text x="20" y="103" class="abt-mono" font-size="12.5" fill="#828BAE">Still learning, still building — code, coffee, debug, repeat.</text>
+
+      <!-- Divider -->
+      <line x1="20" y1="120" x2="640" y2="120" stroke="#262C44" stroke-width="2" stroke-dasharray="4 4" shape-rendering="crispEdges" />
+
+      <!-- 5-step How I Build pixel pipeline -->
+      <text x="20" y="137" class="abt-mono" font-size="9.5" fill="#636C90" letter-spacing="1.0">HOW I BUILD</text>
+      <g transform="translate(20, 144)">
+        <!-- Step 1: PROBLEM -->
+        <rect class="abt-step-1" x="0" y="0" width="96" height="22" fill="#161926" stroke="#7DCFFF" stroke-width="2" shape-rendering="crispEdges" />
+        <text x="48" y="15" class="abt-mono" font-size="10.5" font-weight="700" fill="#D5DAF0" text-anchor="middle">01 PROBLEM</text>
+
+        <text x="112" y="15" class="abt-mono" font-size="11" fill="#4E5678" text-anchor="middle">→</text>
+
+        <!-- Step 2: RESEARCH -->
+        <rect class="abt-step-2" x="128" y="0" width="104" height="22" fill="#161926" stroke="#2D334D" stroke-width="2" shape-rendering="crispEdges" />
+        <text x="180" y="15" class="abt-mono" font-size="10.5" font-weight="700" fill="#D5DAF0" text-anchor="middle">02 RESEARCH</text>
+
+        <text x="248" y="15" class="abt-mono" font-size="11" fill="#4E5678" text-anchor="middle">→</text>
+
+        <!-- Step 3: DESIGN -->
+        <rect class="abt-step-3" x="264" y="0" width="94" height="22" fill="#161926" stroke="#2D334D" stroke-width="2" shape-rendering="crispEdges" />
+        <text x="311" y="15" class="abt-mono" font-size="10.5" font-weight="700" fill="#D5DAF0" text-anchor="middle">03 DESIGN</text>
+
+        <text x="374" y="15" class="abt-mono" font-size="11" fill="#4E5678" text-anchor="middle">→</text>
+
+        <!-- Step 4: BUILD -->
+        <rect class="abt-step-4" x="390" y="0" width="90" height="22" fill="#161926" stroke="#2D334D" stroke-width="2" shape-rendering="crispEdges" />
+        <text x="435" y="15" class="abt-mono" font-size="10.5" font-weight="700" fill="#D5DAF0" text-anchor="middle">04 BUILD</text>
+
+        <text x="496" y="15" class="abt-mono" font-size="11" fill="#4E5678" text-anchor="middle">→</text>
+
+        <!-- Step 5: SHIP -->
+        <rect class="abt-step-5" x="512" y="0" width="88" height="22" fill="#161926" stroke="#2D334D" stroke-width="2" shape-rendering="crispEdges" />
+        <text x="556" y="15" class="abt-mono" font-size="10.5" font-weight="700" fill="#D5DAF0" text-anchor="middle">05 SHIP</text>
+      </g>
+    </g>
+
+    <!-- RIGHT PANEL: Currently Exploring Quests -->
+    <g transform="translate(708, 60)">
+      <path d="M 4,0 H 460 V 4 H 464 V 172 H 460 V 176 H 4 V 172 H 0 V 4 H 4 Z" fill="#1A1E2D" stroke="#2D334D" stroke-width="2" shape-rendering="crispEdges" />
+      <rect x="2" y="8" width="4" height="160" fill="#BB9AF7" shape-rendering="crispEdges" />
+
+      <text x="20" y="25" class="abt-mono" font-size="10.5" font-weight="700" fill="#7D86A8" letter-spacing="1.0">// CURRENT QUESTS</text>
+      <text x="446" y="25" class="abt-mono" font-size="10" fill="#5D6689" text-anchor="end">syandana.my.id ↗</text>
+
+      <!-- Quest 1 -->
+      <g transform="translate(20, 38)">
+        <rect x="0" y="0" width="426" height="36" fill="#161926" stroke="#282E47" stroke-width="2" shape-rendering="crispEdges" />
+        <rect class="abt-quest-1" x="12" y="14" width="8" height="8" fill="#7DCFFF" shape-rendering="crispEdges" />
+        <text x="30" y="17" class="abt-mono" font-size="11.5" font-weight="700" fill="#E2E6F3">Interactive 3D &amp; Shaders</text>
+        <text x="30" y="30" class="abt-mono" font-size="10.5" fill="#7D86A8">Three.js · GLSL · Procedural Worlds</text>
+      </g>
+
+      <!-- Quest 2 -->
+      <g transform="translate(20, 82)">
+        <rect x="0" y="0" width="426" height="36" fill="#161926" stroke="#282E47" stroke-width="2" shape-rendering="crispEdges" />
+        <rect class="abt-quest-2" x="12" y="14" width="8" height="8" fill="#BB9AF7" shape-rendering="crispEdges" />
+        <text x="30" y="17" class="abt-mono" font-size="11.5" font-weight="700" fill="#E2E6F3">Web Motion &amp; UI Craft</text>
+        <text x="30" y="30" class="abt-mono" font-size="10.5" fill="#7D86A8">GSAP · ScrollTrigger · Lenis · React</text>
+      </g>
+
+      <!-- Quest 3 -->
+      <g transform="translate(20, 126)">
+        <rect x="0" y="0" width="426" height="36" fill="#161926" stroke="#282E47" stroke-width="2" shape-rendering="crispEdges" />
+        <rect class="abt-quest-3" x="12" y="14" width="8" height="8" fill="#9ECE6A" shape-rendering="crispEdges" />
+        <text x="30" y="17" class="abt-mono" font-size="11.5" font-weight="700" fill="#E2E6F3">Data, ML &amp; Computer Vision</text>
+        <text x="30" y="30" class="abt-mono" font-size="10.5" fill="#7D86A8">Python · Scikit-learn · OpenCV · YOLOv8</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Pixel Border -->
+  <path d="M 16,8 H 1184 V 12 H 1188 V 16 H 1192 V 244 H 1188 V 248 H 1184 V 252 H 16 V 248 H 12 V 244 H 8 V 16 H 12 V 12 H 16 Z" fill="none" stroke="#313854" stroke-width="2" shape-rendering="crispEdges" />
+  <rect x="18" y="10" width="1164" height="2" fill="#414A6E" opacity="0.7" shape-rendering="crispEdges" />
+</svg>
