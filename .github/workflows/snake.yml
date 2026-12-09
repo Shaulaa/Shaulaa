@@ -39,10 +39,11 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/contrib-theme.json
 
-      - name: Bundle 3D Skyline SVGs into dist
+      - name: Enhance 3D Skyline SVGs with infinite wave animation and pixel frame
         run: |
           mkdir -p dist
-          cp profile-3d-contrib/*.svg dist/
+          python3 .github/enhance_3d_contrib.py --input profile-3d-contrib/profile-muted-night-3d.svg --output dist/profile-muted-night-3d.svg --theme dark
+          python3 .github/enhance_3d_contrib.py --input profile-3d-contrib/profile-paper-pixel-3d.svg --output dist/profile-paper-pixel-3d.svg --theme light
           ls -la dist/
 
       - name: Push generated contribution SVGs to output branch
