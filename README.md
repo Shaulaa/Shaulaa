@@ -1,96 +1,70 @@
-<!-- GitHub profile README for github.com/shaulaa -->
-
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/135608810?v=4" width="118" alt="Rafif Shula Syandana GitHub avatar" />
-  <h1>hey, rafif here.</h1>
-  <p>informatics student · web developer · curious builder</p>
-  <p>
-    <a href="https://syandana.my.id">portfolio</a> ·
-    <a href="https://github.com/shaulaa?tab=repositories">projects</a>
+
+  <!-- Auto-switching Dark / Light Pixel Hero Banner -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=1">
+    <img src="banner.svg?v=1" width="100%" alt="Rafif Shula Syandana — Muted Night Pixel Hero Banner">
+  </picture>
+
+  <br><br>
+
+  <!-- Swinging Pixel Lanyard ID Badge & Tech Orbit -->
+  <p align="center">
+    <img src="lanyard.svg?v=1" width="39.5%" alt="Rafif Shula Syandana Pixel ID Badge">&nbsp;
+    <img src="stack.svg?v=1" width="58.5%" alt="Tech Orbit and Capability Matrix">
   </p>
-  <img src="https://komarev.com/ghpvc/?username=shaulaa&label=profile%20views&color=334155&style=flat" alt="GitHub profile views" />
+
 </div>
 
-## about me
+---
 
-I am **Rafif Shula Syandana**, an informatics student and web developer from Indonesia.
+### About Me
 
-I enjoy building websites that feel good to use, experimenting with interactive experiences, and figuring out how things work behind the scenes. Most of my time goes into **web development**, with a growing interest in **machine learning** and **computer vision**.
+> **Rafif Shula Syandana · Informatics Student & Web Developer (South Jakarta, ID)**  
+> Building web applications, interactive animations, and procedural real-time 3D worlds in the browser — *code, coffee, repeat.*
 
-> building, learning, breaking things, fixing them. usually with coffee.
+- **Currently exploring:** Interactive 3D & WebGL (`Three.js`, `GLSL`), motion choreography (`GSAP`, `Lenis`), and **Data / Machine Learning & Computer Vision** (`Python`, `OpenCV`, `Scikit-learn`).
+- **Philosophy:** Still learning, still building — most of what I learn comes from shipping experiments, breaking things, and figuring out how they work behind the scenes.
+- **Portfolio:** [syandana.my.id](https://www.syandana.my.id/)
 
-## currently building
+---
 
-- **Syandana Lunar World** · An in-progress interactive 3D portfolio set on the moon, with playful low-poly visuals and driving. Adapted from [Bruno Simon Folio 2019](https://bruno-simon.com/).
-- **SMA Purnama website** · A Laravel-based school website and CMS for managing school information, content, and announcements as part of a community project.
-- **Computer vision experiments** · Learning image processing with OpenCV and object detection with YOLOv8.
+### Selected Projects
 
-## tools & technologies
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **[Depthwise](https://github.com/Shaulaa/depthwise)** | Procedural 3D world of five floating islands, airship navigation, and four mini-games — every model, texture, and sound generated in code. | `TypeScript` `Three.js` `GSAP` `Web Audio` | [Demo](https://depthwisee.vercel.app) · [Repo](https://github.com/Shaulaa/depthwise) |
+| **[Inward](https://github.com/Shaulaa/inward)** | Seamless 3D scroll journey into the human body — from skin through the bloodstream down to DNA with custom shaders. | `JavaScript` `Three.js` `GLSL` `Lenis` | [Demo](https://inward-orcin.vercel.app) · [Repo](https://github.com/Shaulaa/inward) |
+| **[Solar System](https://github.com/Shaulaa/solar-system)** | Interactive 3D solar system with Kepler orbits, guided camera flights, true-scale mode, and zoom-out to the Milky Way. | `JavaScript` `Three.js` `GLSL` `GSAP` | [Demo](https://solarsystem-id.vercel.app/) · [Repo](https://github.com/Shaulaa/solar-system) |
+| **[Shoal](https://github.com/Shaulaa/shoal)** | Interactive 3D browser aquarium featuring procedural fish, boids flocking behavior, and custom shaders. | `JavaScript` `Three.js` `Boids` | [Demo](https://shoal-reef.vercel.app) · [Repo](https://github.com/Shaulaa/shoal) |
+| **[Cinevra](https://github.com/Shaulaa/cinevra-)** | Cinematic movie & TV discovery web app powered by TMDB API with trailers, filters, and persistent watchlist. | `HTML` `CSS` `JavaScript` `TMDB API` | [Demo](https://cinevra-khaki.vercel.app) · [Repo](https://github.com/Shaulaa/cinevra-) |
+| **[Trackify](https://github.com/Shaulaa/trackify-daily-tracker)** | Personal productivity PWA for habits, goals, journaling, and mood tracking inspired by *Atomic Habits*. | `JavaScript` `Firebase` `Chart.js` `PWA` | [Demo](https://trackify-daily-tracker.vercel.app/) · [Repo](https://github.com/Shaulaa/trackify-daily-tracker) |
 
-**Web development**
+<sub>More experiments: <a href="https://github.com/Shaulaa/eighty-six">86 Eighty-Six</a> · <a href="https://github.com/Shaulaa/retro-stack">Retro Stack</a> · <a href="https://github.com/Shaulaa/ventora-coffe">Ventora Coffee</a> · <a href="https://github.com/Shaulaa/velvid">Velvid</a> · <a href="https://github.com/Shaulaa/data-mining">Data Mining</a> · <a href="https://github.com/Shaulaa/health-outcome-prediction.ipynb">ML Health Prediction</a></sub>
 
-![HTML5](https://img.shields.io/badge/HTML5-1B2430?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-1B2430?style=flat-square&logo=css&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-1B2430?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-1B2430?style=flat-square&logo=php&logoColor=777BB4)
-![Laravel](https://img.shields.io/badge/Laravel-1B2430?style=flat-square&logo=laravel&logoColor=FF2D20)
-![MySQL](https://img.shields.io/badge/MySQL-1B2430?style=flat-square&logo=mysql&logoColor=4479A1)
+---
 
-**Currently exploring**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1B2430?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-1B2430?style=flat-square&logo=python&logoColor=3776AB)
-![Jupyter](https://img.shields.io/badge/Jupyter-1B2430?style=flat-square&logo=jupyter&logoColor=F37626)
-![OpenCV](https://img.shields.io/badge/OpenCV-1B2430?style=flat-square&logo=opencv&logoColor=5C3EE8)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-1B2430?style=flat-square)
-
-## selected projects
-
-<details>
-<summary><b>retro-stack</b> · browser game</summary>
-
-A retro arcade-style puzzle game with Marathon and Sprint 40 modes, built with vanilla HTML, CSS, and JavaScript.
-
-[Explore repository](https://github.com/Shaulaa/retro-stack)
-</details>
-
-<details>
-<summary><b>health-outcome-prediction.ipynb</b> · machine learning</summary>
-
-A notebook exploring diabetes risk prediction using a Decision Tree model.
-
-[Explore repository](https://github.com/Shaulaa/health-outcome-prediction.ipynb)
-</details>
-
-<details>
-<summary><b>ventora-coffe</b> · TypeScript</summary>
-
-A TypeScript repository from my web development practice.
-
-[Explore repository](https://github.com/Shaulaa/ventora-coffe)
-</details>
-
-<details>
-<summary><b>more experiments</b> · JavaScript</summary>
-
-Other projects and experiments from my GitHub profile.
-
-[fixin](https://github.com/Shaulaa/fixin) · [cinevra-](https://github.com/Shaulaa/cinevra-)
-</details>
-
-## github at a glance
+### Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shaulaa&show_icons=true&hide_border=true&theme=github_dark" height="165" alt="Rafif's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaulaa&layout=compact&hide_border=true&theme=github_dark" height="165" alt="Languages used across public GitHub repositories" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Shaulaa/Shaulaa/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Pixel Snake Animation">
+  </picture>
 </div>
 
-## contribution activity
+---
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaulaa&theme=github-compact&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-</div>
+### Connect
 
-## find me online
-
-[Portfolio](https://syandana.my.id) · [GitHub](https://github.com/shaulaa)
+<p align="center">
+  <a href="https://www.syandana.my.id/"><img src="https://img.shields.io/badge/Portfolio-syandana.my.id-1E2130?style=flat-square&logo=vercel&logoColor=9ECE6A&labelColor=161821" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://github.com/Shaulaa"><img src="https://img.shields.io/badge/GitHub-@Shaulaa-1E2130?style=flat-square&logo=github&logoColor=E2E6F3&labelColor=161821" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rafif-shula-syandana"><img src="https://img.shields.io/badge/LinkedIn-Rafif_Syandana-1E2130?style=flat-square&logo=linkedin&logoColor=7DCFFF&labelColor=161821" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:rafifsyandana@gmail.com"><img src="https://img.shields.io/badge/Email-rafifsyandana@gmail.com-1E2130?style=flat-square&logo=gmail&logoColor=BB9AF7&labelColor=161821" alt="Email" /></a>
+</p>
